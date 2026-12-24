@@ -1,0 +1,57 @@
+{
+  "id": "golden-horizon",
+  "label": "Golden Horizon",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0c0b14",
+    "foreground": "#f7efe2",
+    "primary": "#ffae42",
+    "primaryForeground": "#1b1208",
+    "codeForeground": "#ffd089",
+    "sidebar": "#090810",
+    "card": "#151220",
+    "homeGlow": "#ff9e3d26",
+    "border": "#a892d624",
+    "cardBorder": "#c4a8ff24",
+    "link": "#ffc966",
+    "success": "#7cd49b",
+    "warning": "#ffb347",
+    "error": "#ff7a7a",
+    "sidebarStrong": "#07060c",
+    "cardStrong": "#1c182a",
+    "borderStrong": "#a892d63d",
+    "cardBorderStrong": "#c4a8ff3d"
+  },
+  "syntax": {
+    "comment": "#9a8ea8",
+    "punctuation": "#bfb3c9",
+    "property": "#ffb870",
+    "deleted": "#ff7e85",
+    "inserted": "#88d4a0",
+    "tag": "#ff8e72",
+    "constant": "#f7c59f",
+    "number": "#ffaa64",
+    "string": "#9ee0a8",
+    "attrName": "#ffd17a",
+    "builtin": "#8ecae6",
+    "operator": "#f5a97f",
+    "variable": "#f5e9dc",
+    "attrValue": "#a8e0b0",
+    "keyword": "#d49bff",
+    "function": "#ffd166",
+    "className": "#ffbc7d",
+    "regex": "#7fd8be"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/sun-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/sun-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.5
+    }
+  }
+}

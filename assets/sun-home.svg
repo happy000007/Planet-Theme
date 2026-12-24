@@ -1,0 +1,1122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Deep Midnight Cosmic Sky -->
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#04040a"/>
+      <stop offset="22%" stop-color="#0a0916"/>
+      <stop offset="46%" stop-color="#161026"/>
+      <stop offset="65%" stop-color="#21162c"/>
+      <stop offset="84%" stop-color="#100d19"/>
+      <stop offset="100%" stop-color="#0c0b14"/>
+    </linearGradient>
+
+    <radialGradient id="nebulaCenter" cx="800" cy="175" r="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffbc5e" stop-opacity="0.24"/>
+      <stop offset="28%" stop-color="#7c44ab" stop-opacity="0.14"/>
+      <stop offset="62%" stop-color="#261942" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#04040a" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="nebulaLeft" cx="300" cy="238" r="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b7ab8" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#3c3059" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#04040a" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="nebulaRight" cx="1310" cy="238" r="205" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9b91b0" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#453b54" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#04040a" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Hope Gaze Beams -->
+    <linearGradient id="hopeBeam" x1="800" y1="138" x2="800" y2="435" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffe7a8" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#ceb0ff" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffe09e" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sideBeamL" x1="330" y1="225" x2="795" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#bfb0f0" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#bfb0f0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sideBeamR" x1="1270" y1="225" x2="805" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ded6ed" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ded6ed" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- 1. SURYA (Sun — Realistic Chromosphere + Golden Core) -->
+    <radialGradient id="suryaHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffef5" stop-opacity="1"/>
+      <stop offset="28%" stop-color="#ffdc7a" stop-opacity="0.72"/>
+      <stop offset="58%" stop-color="#ff8c2e" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ff5a1f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="suryaDisc" cx="50%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#fffef0"/>
+      <stop offset="46%" stop-color="#ffe58f"/>
+      <stop offset="76%" stop-color="#ffaa3b"/>
+      <stop offset="94%" stop-color="#e8681f"/>
+      <stop offset="100%" stop-color="#c44214"/>
+    </radialGradient>
+    <linearGradient id="suryaRay" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffe9ab" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#ff8a3d" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- 2. CHANDRA (Moon — Lit on RIGHT from Surya, Cratered Silver) -->
+    <radialGradient id="chandraGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e8f2ff" stop-opacity="0.65"/>
+      <stop offset="55%" stop-color="#8fb0e8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#8fb0e8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="chandraBody" cx="72%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="38%" stop-color="#e1ecff"/>
+      <stop offset="70%" stop-color="#9cb0cf"/>
+      <stop offset="100%" stop-color="#3c4763"/>
+    </radialGradient>
+    <clipPath id="chandraClip"><circle cx="0" cy="0" r="24"/></clipPath>
+
+    <!-- 3. MANGALA (Mars — Lit on RIGHT from Surya, Dusty Rust + Polar Cap) -->
+    <radialGradient id="marsGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff7a52" stop-opacity="0.56"/>
+      <stop offset="55%" stop-color="#a82d1f" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#a82d1f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="marsBody" cx="74%" cy="42%" r="74%">
+      <stop offset="0%" stop-color="#ffbf94"/>
+      <stop offset="36%" stop-color="#e6643f"/>
+      <stop offset="70%" stop-color="#a32f22"/>
+      <stop offset="100%" stop-color="#3b1114"/>
+    </radialGradient>
+    <clipPath id="marsClip"><circle cx="0" cy="0" r="20"/></clipPath>
+
+    <!-- 4. BUDHA (Mercury — Lit on LEFT from Surya, Jade-Emerald Mist) -->
+    <radialGradient id="budhaGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7ef5bd" stop-opacity="0.54"/>
+      <stop offset="55%" stop-color="#1f8a65" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1f8a65" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="budhaBody" cx="26%" cy="42%" r="74%">
+      <stop offset="0%" stop-color="#d9ffea"/>
+      <stop offset="34%" stop-color="#4de0a0"/>
+      <stop offset="68%" stop-color="#1a7d5e"/>
+      <stop offset="100%" stop-color="#0b2b27"/>
+    </radialGradient>
+    <clipPath id="budhaClip"><circle cx="0" cy="0" r="19"/></clipPath>
+
+    <!-- 5. BRIHASPATI (Jupiter — Lit on LEFT from Surya, Realistic Cloud Bands) -->
+    <radialGradient id="jupiterGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe194" stop-opacity="0.54"/>
+      <stop offset="55%" stop-color="#bd7824" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#bd7824" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="jupiterBase" cx="28%" cy="42%" r="76%">
+      <stop offset="0%" stop-color="#fff4cf"/>
+      <stop offset="38%" stop-color="#ebb66a"/>
+      <stop offset="72%" stop-color="#ad6b2f"/>
+      <stop offset="100%" stop-color="#422212"/>
+    </radialGradient>
+    <radialGradient id="jupiterShade" cx="24%" cy="40%" r="82%">
+      <stop offset="0%" stop-color="#ffeec2" stop-opacity="0.18"/>
+      <stop offset="56%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#180b08" stop-opacity="0.62"/>
+    </radialGradient>
+    <clipPath id="jupiterClip"><circle cx="0" cy="0" r="30"/></clipPath>
+
+    <!-- 6. SHUKRA (Venus — Lit on LEFT from Surya, Pearly Rose Clouds) -->
+    <radialGradient id="venusGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff2fb" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#e3a8e6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#e3a8e6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="venusBody" cx="26%" cy="40%" r="74%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#fae1f4"/>
+      <stop offset="74%" stop-color="#c48cbf"/>
+      <stop offset="100%" stop-color="#4a284f"/>
+    </radialGradient>
+    <clipPath id="venusClip"><circle cx="0" cy="0" r="21"/></clipPath>
+
+    <!-- 7. SHANI (Saturn — Lit on RIGHT from Surya, Sapphire-Ice + Cassini Rings) -->
+    <radialGradient id="saturnGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9cb5f0" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#425587" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#425587" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="saturnBody" cx="72%" cy="42%" r="74%">
+      <stop offset="0%" stop-color="#dde8ff"/>
+      <stop offset="38%" stop-color="#879ed1"/>
+      <stop offset="72%" stop-color="#47588a"/>
+      <stop offset="100%" stop-color="#181f38"/>
+    </radialGradient>
+    <clipPath id="saturnClip"><circle cx="0" cy="0" r="24"/></clipPath>
+
+    <!-- 8. RAHU (North Node — Realistic Swirling Shadow Smoke Planet) -->
+    <radialGradient id="rahuCore" cx="68%" cy="44%" r="72%">
+      <stop offset="0%" stop-color="#3c3059"/>
+      <stop offset="48%" stop-color="#151022"/>
+      <stop offset="86%" stop-color="#08060d"/>
+      <stop offset="100%" stop-color="#030206"/>
+    </radialGradient>
+    <radialGradient id="rahuSmokeA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a898d4" stop-opacity="0.56"/>
+      <stop offset="52%" stop-color="#5a4980" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1e1730" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rahuSmokeB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#cfc4eb" stop-opacity="0.36"/>
+      <stop offset="60%" stop-color="#4a3c6b" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0d0a17" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="rahuClip"><circle cx="0" cy="0" r="26"/></clipPath>
+
+    <!-- 9. KETU (South Node — Realistic Shadow Smoke Comet Planet) -->
+    <radialGradient id="ketuCore" cx="32%" cy="44%" r="72%">
+      <stop offset="0%" stop-color="#453c52"/>
+      <stop offset="50%" stop-color="#181321"/>
+      <stop offset="86%" stop-color="#09070e"/>
+      <stop offset="100%" stop-color="#030206"/>
+    </radialGradient>
+    <linearGradient id="ketuTailA" x1="0" y1="0" x2="1" y2="0.45">
+      <stop offset="0%" stop-color="#cfc6de" stop-opacity="0.54"/>
+      <stop offset="38%" stop-color="#7c7094" stop-opacity="0.32"/>
+      <stop offset="76%" stop-color="#3c334d" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#100c18" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="ketuClip"><circle cx="0" cy="0" r="24"/></clipPath>
+
+    <!-- Subtle Soft Cheek Blush -->
+    <radialGradient id="blushWarm" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff857a" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#ff857a" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- 9 Planet Blessing Ray Gradients (Planet -> Kid) -->
+    <linearGradient id="bless0" x1="800" y1="134" x2="800" y2="438" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff6c7" stop-opacity="0.5"/>
+      <stop offset="55%" stop-color="#ffbf54" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffbf54" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="bless1" x1="924" y1="98" x2="835" y2="438" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d4ffea" stop-opacity="0.44"/>
+      <stop offset="55%" stop-color="#45e0a0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#45e0a0" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="bless2" x1="1048" y1="122" x2="868" y2="438" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff2c4" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#f0ad42" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#f0ad42" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="bless3" x1="1182" y1="168" x2="898" y2="438" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff0fc" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#e6a0e6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#e6a0e6" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="bless4" x1="1315" y1="238" x2="925" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f4effa" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#aba0c2" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#aba0c2" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="bless5" x1="285" y1="238" x2="675" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#efe6ff" stop-opacity="0.44"/>
+      <stop offset="55%" stop-color="#9e82d9" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#9e82d9" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="bless6" x1="418" y1="168" x2="702" y2="438" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e3ecff" stop-opacity="0.44"/>
+      <stop offset="55%" stop-color="#7c9ce8" stop-opacity="0.19"/>
+      <stop offset="100%" stop-color="#7c9ce8" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="bless7" x1="552" y1="122" x2="732" y2="438" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5f9ff" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#a8c6f5" stop-opacity="0.21"/>
+      <stop offset="100%" stop-color="#a8c6f5" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="bless8" x1="676" y1="98" x2="765" y2="438" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffd8c4" stop-opacity="0.44"/>
+      <stop offset="55%" stop-color="#eb6844" stop-opacity="0.19"/>
+      <stop offset="100%" stop-color="#eb6844" stop-opacity="0.02"/>
+    </linearGradient>
+    <filter id="blessBlur" x="-30%" y="-20%" width="160%" height="140%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+
+    <!-- Hills -->
+    <linearGradient id="farHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c162b"/>
+      <stop offset="100%" stop-color="#0e0c18"/>
+    </linearGradient>
+    <linearGradient id="foreHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#100d18"/>
+      <stop offset="70%" stop-color="#0d0b14"/>
+      <stop offset="100%" stop-color="#0c0b14"/>
+    </linearGradient>
+    <linearGradient id="hillRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b7ab8" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#c9b4ff" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#ffe29e" stop-opacity="0.88"/>
+      <stop offset="68%" stop-color="#c9b4ff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8b7ab8" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="smokeBlur" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="8.5"/>
+    </filter>
+    <filter id="smokeFine" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="tinyGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
+    <filter id="kidHalo" x="-90%" y="-90%" width="280%" height="280%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <style>
+    .surya-rays {
+      transform-box: fill-box;
+      transform-origin: center center;
+      animation: spinSlow 76s linear infinite;
+    }
+    .surya-pulse {
+      transform-box: fill-box;
+      transform-origin: center center;
+      animation: pulseGlow 6s ease-in-out infinite;
+    }
+    .rahu-smoke-1 {
+      transform-box: fill-box;
+      transform-origin: center center;
+      animation: smokeSpinCW 26s linear infinite;
+    }
+    .rahu-smoke-2 {
+      transform-box: fill-box;
+      transform-origin: center center;
+      animation: smokeSpinCCW 34s linear infinite;
+    }
+    .ketu-smoke-tail {
+      transform-box: fill-box;
+      transform-origin: 10% 34%;
+      animation: tailWave 7s ease-in-out infinite;
+    }
+    .bob-a { animation: bobA 8s ease-in-out infinite; }
+    .bob-b { animation: bobB 9.4s ease-in-out infinite 1.2s; }
+    .bob-c { animation: bobA 10.6s ease-in-out infinite 2.4s; }
+    .venus-sparkle {
+      transform-box: fill-box;
+      transform-origin: center center;
+      animation: sparkle 4.2s ease-in-out infinite;
+    }
+    .hope-beams { animation: beamBreath 8s ease-in-out infinite; }
+    .star-1 { animation: twinkle 3.8s ease-in-out infinite; }
+    .star-2 { animation: twinkle 5.1s ease-in-out infinite 1.3s; }
+    .star-3 { animation: twinkle 4.4s ease-in-out infinite 2.6s; }
+
+    /* Natural staggered cute eye blinks across the 9 planets! */
+    .blink-1 { transform-box: fill-box; transform-origin: center center; animation: eyeBlink 5.4s ease-in-out infinite 0.2s; }
+    .blink-2 { transform-box: fill-box; transform-origin: center center; animation: eyeBlink 6.6s ease-in-out infinite 1.5s; }
+    .blink-3 { transform-box: fill-box; transform-origin: center center; animation: eyeBlink 7.2s ease-in-out infinite 2.8s; }
+    .blink-4 { transform-box: fill-box; transform-origin: center center; animation: eyeBlink 5.9s ease-in-out infinite 4.1s; }
+    .blink-5 { transform-box: fill-box; transform-origin: center center; animation: eyeBlink 8.0s ease-in-out infinite 0.9s; }
+
+    .scarf-wave {
+      transform-box: fill-box;
+      transform-origin: 96% 18%;
+      animation: scarfFlutter 4.6s ease-in-out infinite;
+    }
+    .scarf-tail-2 {
+      transform-box: fill-box;
+      transform-origin: 98% 12%;
+      animation: scarfFlutterAlt 4.1s ease-in-out infinite 0.5s;
+    }
+
+    /* 90s Synchronized Kid Walk, Turn, Gaze and Hope Pose Cycle (10s per planet x 9 planets) */
+    .kid-walk {
+      animation: kidWalk90 90s ease-in-out infinite;
+    }
+    .kid-bob {
+      animation: kidBob90 90s ease-in-out infinite;
+    }
+    .leg-front {
+      transform-box: fill-box;
+      transform-origin: 50% 50%;
+      animation: legSwingF90 90s ease-in-out infinite;
+    }
+    .leg-back {
+      transform-box: fill-box;
+      transform-origin: 50% 50%;
+      animation: legSwingB90 90s ease-in-out infinite;
+    }
+    .kid-turn {
+      transform-box: fill-box;
+      transform-origin: 50% 100%;
+      animation: kidTurn90 90s ease-in-out infinite;
+    }
+    .kid-head {
+      transform-box: fill-box;
+      transform-origin: 50% 50%;
+      animation: kidHead90 90s ease-in-out infinite;
+    }
+    .kid-arm {
+      transform-box: fill-box;
+      transform-origin: 50% 50%;
+      animation: kidArm90 90s ease-in-out infinite;
+    }
+
+    /* Blessing Ray Visibility Synced to Each Planet's 10s Gaze Hold */
+    .bless-0 { animation: blessRay0 90s ease-in-out infinite; }
+    .bless-1 { animation: blessRay1 90s ease-in-out infinite; }
+    .bless-2 { animation: blessRay2 90s ease-in-out infinite; }
+    .bless-3 { animation: blessRay3 90s ease-in-out infinite; }
+    .bless-4 { animation: blessRay4 90s ease-in-out infinite; }
+    .bless-5 { animation: blessRay5 90s ease-in-out infinite; }
+    .bless-6 { animation: blessRay6 90s ease-in-out infinite; }
+    .bless-7 { animation: blessRay7 90s ease-in-out infinite; }
+    .bless-8 { animation: blessRay8 90s ease-in-out infinite; }
+
+    /* Planet Acknowledgment Glow Rings synced to each 10s window of the 90s cycle */
+    .ack-0 { transform-box: fill-box; transform-origin: center center; animation: ackPulse0 90s ease-in-out infinite; }
+    .ack-1 { transform-box: fill-box; transform-origin: center center; animation: ackPulse1 90s ease-in-out infinite; }
+    .ack-2 { transform-box: fill-box; transform-origin: center center; animation: ackPulse2 90s ease-in-out infinite; }
+    .ack-3 { transform-box: fill-box; transform-origin: center center; animation: ackPulse3 90s ease-in-out infinite; }
+    .ack-4 { transform-box: fill-box; transform-origin: center center; animation: ackPulse4 90s ease-in-out infinite; }
+    .ack-5 { transform-box: fill-box; transform-origin: center center; animation: ackPulse5 90s ease-in-out infinite; }
+    .ack-6 { transform-box: fill-box; transform-origin: center center; animation: ackPulse6 90s ease-in-out infinite; }
+    .ack-7 { transform-box: fill-box; transform-origin: center center; animation: ackPulse7 90s ease-in-out infinite; }
+    .ack-8 { transform-box: fill-box; transform-origin: center center; animation: ackPulse8 90s ease-in-out infinite; }
+
+    /* Smooth hilltop positions x=675..925 relative to center (800, 432) */
+    @keyframes kidWalk90 {
+      0%, 10.6% { transform: translate(0px, 0px); }
+      12.8%, 21.8% { transform: translate(35px, 1px); }
+      24.0%, 32.9% { transform: translate(68px, 2px); }
+      35.1%, 44.0% { transform: translate(98px, 3px); }
+      46.2%, 54.6% { transform: translate(125px, 4px); }
+      /* Long gentle walk back across the hilltop from right (925) to left (675) */
+      58.5%, 66.2% { transform: translate(-125px, 4px); }
+      68.4%, 77.3% { transform: translate(-98px, 3px); }
+      79.5%, 88.4% { transform: translate(-68px, 2px); }
+      90.6%, 97.6% { transform: translate(-35px, 1px); }
+      100% { transform: translate(0px, 0px); }
+    }
+
+    @keyframes kidBob90 {
+      0%, 10.5%, 13%, 21.7%, 24.2%, 32.8%, 35.3%, 43.9%, 46.4%, 54.5%, 58.7%, 66.1%, 68.6%, 77.2%, 79.7%, 88.3%, 90.8%, 97.5%, 100% { transform: translateY(0px); }
+      11.1%, 12.2%, 22.3%, 23.4%, 33.4%, 34.5%, 44.5%, 45.6%, 55.2%, 56.2%, 57.2%, 58.1%, 66.8%, 67.8%, 77.9%, 78.9%, 89.0%, 90.0%, 98.3%, 99.3% { transform: translateY(-3px); }
+    }
+
+    @keyframes legSwingF90 {
+      0%, 10.5%, 12.9%, 21.7%, 24.1%, 32.8%, 35.2%, 43.9%, 46.3%, 54.5%, 58.6%, 66.1%, 68.5%, 77.2%, 79.6%, 88.3%, 90.7%, 97.5%, 100% { transform: rotate(0deg); }
+      11.0%, 22.2%, 33.3%, 44.4%, 55.0%, 56.4%, 57.8%, 66.7%, 77.8%, 88.9%, 98.1% { transform: rotate(19deg); }
+      11.7%, 22.9%, 34.0%, 45.1%, 55.7%, 57.1%, 67.4%, 78.5%, 89.6%, 98.9% { transform: rotate(-18deg); }
+      12.3%, 23.5%, 34.6%, 45.7%, 68.0%, 79.1%, 90.2%, 99.5% { transform: rotate(14deg); }
+    }
+
+    @keyframes legSwingB90 {
+      0%, 10.5%, 12.9%, 21.7%, 24.1%, 32.8%, 35.2%, 43.9%, 46.3%, 54.5%, 58.6%, 66.1%, 68.5%, 77.2%, 79.6%, 88.3%, 90.7%, 97.5%, 100% { transform: rotate(0deg); }
+      11.0%, 22.2%, 33.3%, 44.4%, 55.0%, 56.4%, 57.8%, 66.7%, 77.8%, 88.9%, 98.1% { transform: rotate(-19deg); }
+      11.7%, 22.9%, 34.0%, 45.1%, 55.7%, 57.1%, 67.4%, 78.5%, 89.6%, 98.9% { transform: rotate(18deg); }
+      12.3%, 23.5%, 34.6%, 45.7%, 68.0%, 79.1%, 90.2%, 99.5% { transform: rotate(-14deg); }
+    }
+
+    @keyframes kidTurn90 {
+      0%, 54.4% { transform: scaleX(1); }
+      55.0%, 97.6% { transform: scaleX(-1); }
+      98.2%, 100% { transform: scaleX(1); }
+    }
+
+    @keyframes kidHead90 {
+      /* 0-10s Surya */
+      0%, 10.4% { transform: rotate(-22deg); }
+      /* Walk and Look Budha */
+      12.9%, 21.5% { transform: rotate(-18deg); }
+      /* Walk and Look Brihaspati */
+      24.1%, 32.6% { transform: rotate(-10deg); }
+      /* Walk and Look Shukra */
+      35.2%, 43.7% { transform: rotate(-2deg); }
+      /* Walk and Look Ketu */
+      46.3%, 54.4% { transform: rotate(7deg); }
+      /* Turn and Long Walk -> Rahu */
+      58.6%, 65.9% { transform: rotate(7deg); }
+      /* Walk and Look Shani */
+      68.5%, 77.0% { transform: rotate(-2deg); }
+      /* Walk and Look Chandra */
+      79.6%, 88.1% { transform: rotate(-10deg); }
+      /* Walk and Look Mangala */
+      90.7%, 97.4% { transform: rotate(-18deg); }
+      100% { transform: rotate(-22deg); }
+    }
+
+    @keyframes kidArm90 {
+      /* Gentle lowered arm swing during each walk, then raised hopeful reach during gaze */
+      0%, 1.5% { transform: rotate(-20deg); }
+      5.5% { transform: rotate(-30deg); }
+      9.8% { transform: rotate(-20deg); }
+      11.5% { transform: rotate(42deg); }
+      13.2% { transform: rotate(-14deg); }
+      17.2% { transform: rotate(-24deg); }
+      21.4% { transform: rotate(-14deg); }
+      22.8% { transform: rotate(42deg); }
+      24.4% { transform: rotate(-4deg); }
+      28.4% { transform: rotate(-14deg); }
+      32.4% { transform: rotate(-4deg); }
+      34.0% { transform: rotate(42deg); }
+      35.6% { transform: rotate(8deg); }
+      39.5% { transform: rotate(-2deg); }
+      43.5% { transform: rotate(8deg); }
+      45.0% { transform: rotate(42deg); }
+      46.6% { transform: rotate(20deg); }
+      50.5% { transform: rotate(10deg); }
+      54.2% { transform: rotate(20deg); }
+      56.5% { transform: rotate(48deg); }
+      59.0% { transform: rotate(20deg); }
+      62.5% { transform: rotate(10deg); }
+      65.8% { transform: rotate(20deg); }
+      67.3% { transform: rotate(42deg); }
+      68.9% { transform: rotate(8deg); }
+      72.8% { transform: rotate(-2deg); }
+      76.8% { transform: rotate(8deg); }
+      78.4% { transform: rotate(42deg); }
+      80.0% { transform: rotate(-4deg); }
+      84.0% { transform: rotate(-14deg); }
+      87.8% { transform: rotate(-4deg); }
+      89.4% { transform: rotate(42deg); }
+      91.0% { transform: rotate(-14deg); }
+      94.5% { transform: rotate(-24deg); }
+      97.4% { transform: rotate(-14deg); }
+      98.8% { transform: rotate(38deg); }
+      100% { transform: rotate(-20deg); }
+    }
+
+    @keyframes blessRay0 { 0%, 10.6%, 99.6%, 100% { opacity: 0; } 1.2%, 9.2% { opacity: 1; } }
+    @keyframes blessRay1 { 0%, 12.6%, 22.0%, 100% { opacity: 0; } 14.0%, 20.6% { opacity: 0.95; } }
+    @keyframes blessRay2 { 0%, 23.8%, 33.1%, 100% { opacity: 0; } 25.2%, 31.6% { opacity: 0.95; } }
+    @keyframes blessRay3 { 0%, 34.9%, 44.2%, 100% { opacity: 0; } 36.4%, 42.6% { opacity: 0.95; } }
+    @keyframes blessRay4 { 0%, 46.0%, 54.6%, 100% { opacity: 0; } 47.4%, 53.2% { opacity: 0.92; } }
+    @keyframes blessRay5 { 0%, 58.3%, 66.3%, 100% { opacity: 0; } 59.8%, 65.0% { opacity: 0.95; } }
+    @keyframes blessRay6 { 0%, 68.2%, 77.4%, 100% { opacity: 0; } 69.8%, 76.0% { opacity: 0.95; } }
+    @keyframes blessRay7 { 0%, 79.3%, 88.5%, 100% { opacity: 0; } 80.8%, 87.0% { opacity: 0.98; } }
+    @keyframes blessRay8 { 0%, 90.4%, 97.6%, 100% { opacity: 0; } 91.8%, 96.4% { opacity: 0.95; } }
+
+    @keyframes ackPulse0 { 0%, 10.6%, 100% { opacity: 0; transform: scale(0.9); } 1.5%, 9.0% { opacity: 0.95; transform: scale(1.2); } }
+    @keyframes ackPulse1 { 0%, 12.6%, 22.0%, 100% { opacity: 0; transform: scale(0.9); } 14.0%, 20.6% { opacity: 0.95; transform: scale(1.24); } }
+    @keyframes ackPulse2 { 0%, 23.8%, 33.1%, 100% { opacity: 0; transform: scale(0.9); } 25.2%, 31.6% { opacity: 0.95; transform: scale(1.22); } }
+    @keyframes ackPulse3 { 0%, 34.9%, 44.2%, 100% { opacity: 0; transform: scale(0.9); } 36.4%, 42.6% { opacity: 0.95; transform: scale(1.24); } }
+    @keyframes ackPulse4 { 0%, 46.0%, 54.6%, 100% { opacity: 0; transform: scale(0.9); } 47.4%, 53.2% { opacity: 0.95; transform: scale(1.24); } }
+    @keyframes ackPulse5 { 0%, 58.3%, 66.3%, 100% { opacity: 0; transform: scale(0.9); } 59.8%, 65.0% { opacity: 0.95; transform: scale(1.24); } }
+    @keyframes ackPulse6 { 0%, 68.2%, 77.4%, 100% { opacity: 0; transform: scale(0.9); } 69.8%, 76.0% { opacity: 0.95; transform: scale(1.22); } }
+    @keyframes ackPulse7 { 0%, 79.3%, 88.5%, 100% { opacity: 0; transform: scale(0.9); } 80.8%, 87.0% { opacity: 0.95; transform: scale(1.24); } }
+    @keyframes ackPulse8 { 0%, 90.4%, 97.6%, 100% { opacity: 0; transform: scale(0.9); } 91.8%, 96.4% { opacity: 0.95; transform: scale(1.24); } }
+    .grass-sway {
+      transform-box: fill-box;
+      transform-origin: 50% 100%;
+      animation: sway 5.6s ease-in-out infinite;
+    }
+    .mote-1 { animation: moteRise 11s ease-in-out infinite; }
+    .mote-2 { animation: moteRise 14s ease-in-out infinite 2.5s; }
+    .mote-3 { animation: moteRise 12.5s ease-in-out infinite 5s; }
+
+    @keyframes eyeBlink {
+      0%, 91%, 100% { transform: scaleY(1); }
+      94.5% { transform: scaleY(0.1); }
+      97.5% { transform: scaleY(1); }
+    }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes smokeSpinCW {
+      from { transform: rotate(0deg) scale(1); }
+      50% { transform: rotate(180deg) scale(1.07); }
+      to { transform: rotate(360deg) scale(1); }
+    }
+    @keyframes smokeSpinCCW {
+      from { transform: rotate(360deg) scale(1.05); }
+      50% { transform: rotate(180deg) scale(0.95); }
+      to { transform: rotate(0deg) scale(1.05); }
+    }
+    @keyframes tailWave {
+      0%, 100% { transform: rotate(-2deg) scaleX(1); opacity: 0.9; }
+      50% { transform: rotate(3.2deg) scaleX(1.07); opacity: 1; }
+    }
+    @keyframes pulseGlow {
+      0%, 100% { transform: scale(1); opacity: 0.92; }
+      50% { transform: scale(1.1); opacity: 1; }
+    }
+    @keyframes bobA {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4.5px); }
+    }
+    @keyframes bobB {
+      0%, 100% { transform: translateY(-2.5px); }
+      50% { transform: translateY(3.5px); }
+    }
+    @keyframes sparkle {
+      0%, 100% { transform: scale(0.84) rotate(0deg); opacity: 0.6; }
+      50% { transform: scale(1.16) rotate(12deg); opacity: 1; }
+    }
+    @keyframes beamBreath {
+      0%, 100% { opacity: 0.62; }
+      50% { opacity: 1; }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.22; }
+      50% { opacity: 0.98; }
+    }
+    @keyframes scarfFlutter {
+      0%, 100% { transform: rotate(0deg) skewY(0deg); }
+      40% { transform: rotate(4.2deg) skewY(-2deg); }
+      75% { transform: rotate(-2.4deg) skewY(1.6deg); }
+    }
+    @keyframes scarfFlutterAlt {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(6deg); }
+    }
+    @keyframes sway {
+      0%, 100% { transform: rotate(-2deg); }
+      50% { transform: rotate(3deg); }
+    }
+    @keyframes moteRise {
+      0% { transform: translate(0px, 18px); opacity: 0; }
+      20% { opacity: 0.95; }
+      65% { transform: translate(12px, -46px); opacity: 0.72; }
+      100% { transform: translate(-8px, -108px); opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .surya-rays, .surya-pulse, .rahu-smoke-1, .rahu-smoke-2,
+      .ketu-smoke-tail, .bob-a, .bob-b, .bob-c, .venus-sparkle,
+      .hope-beams, .star-1, .star-2, .star-3, .blink-1, .blink-2,
+      .blink-3, .blink-4, .blink-5, .scarf-wave, .scarf-tail-2,
+      .grass-sway, .mote-1, .mote-2, .mote-3,
+      .kid-walk, .kid-bob, .leg-front, .leg-back,
+      .kid-turn, .kid-head, .kid-arm,
+      .bless-0, .bless-1, .bless-2, .bless-3, .bless-4, .bless-5, .bless-6, .bless-7, .bless-8,
+      .ack-0, .ack-1, .ack-2, .ack-3, .ack-4, .ack-5, .ack-6, .ack-7, .ack-8 {
+        animation: none;
+      }
+    }
+  </style>
+
+  <!-- Deep Midnight Sky & Nebulas -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#nebulaCenter)"/>
+  <circle cx="300" cy="238" r="190" fill="url(#nebulaLeft)"/>
+  <circle cx="1310" cy="238" r="205" fill="url(#nebulaRight)"/>
+
+  <!-- Rich Starfield -->
+  <g fill="#f5efff">
+    <circle class="star-1" cx="95" cy="64" r="1.4"/>
+    <circle class="star-2" cx="165" cy="148" r="1.1"/>
+    <circle class="star-3" cx="220" cy="86" r="1.6"/>
+    <circle class="star-1" cx="350" cy="54" r="1.2"/>
+    <circle class="star-2" cx="468" cy="72" r="1.3"/>
+    <circle class="star-3" cx="515" cy="36" r="1.0"/>
+    <circle class="star-1" cx="635" cy="48" r="1.5"/>
+    <circle class="star-2" cx="745" cy="32" r="1.2"/>
+    <circle class="star-3" cx="870" cy="42" r="1.4"/>
+    <circle class="star-1" cx="995" cy="34" r="1.1"/>
+    <circle class="star-2" cx="1125" cy="58" r="1.5"/>
+    <circle class="star-3" cx="1235" cy="74" r="1.2"/>
+    <circle class="star-1" cx="1370" cy="62" r="1.6"/>
+    <circle class="star-2" cx="1480" cy="118" r="1.3"/>
+    <circle class="star-3" cx="1520" cy="210" r="1.1"/>
+    <circle class="star-1" cx="115" cy="278" r="1.2"/>
+    <circle class="star-2" cx="205" cy="348" r="1.1"/>
+    <circle class="star-3" cx="415" cy="312" r="1.0"/>
+    <circle class="star-1" cx="585" cy="270" r="1.2"/>
+    <circle class="star-2" cx="1015" cy="276" r="1.2"/>
+    <circle class="star-3" cx="1175" cy="318" r="1.1"/>
+    <circle class="star-1" cx="1410" cy="336" r="1.3"/>
+    <circle class="star-2" cx="1495" cy="295" r="1.0"/>
+    <circle class="star-3" cx="72" cy="195" r="1.5"/>
+    <circle class="star-1" cx="1250" cy="138" r="1.1"/>
+    <circle class="star-2" cx="385" cy="128" r="1.0"/>
+  </g>
+
+  <!-- Subtle Sacred Celestial Arc -->
+  <path d="M285 238 Q800 4 1315 238" fill="none" stroke="#c8b8ff" stroke-width="1" stroke-dasharray="3 9" opacity="0.22"/>
+  <path d="M335 280 Q800 66 1265 280" fill="none" stroke="#ffd885" stroke-width="0.8" stroke-dasharray="2 12" opacity="0.16"/>
+
+  <!-- Dedicated Colored Blessing Rays Shined Down From the Exact Planet the Kid Is Looking At -->
+  <g filter="url(#blessBlur)">
+    <g class="bless-0">
+      <polygon points="800,134 734,438 866,438" fill="url(#bless0)"/>
+      <polygon points="800,134 776,438 824,438" fill="url(#bless0)" opacity="0.72"/>
+      <ellipse cx="800" cy="432" rx="66" ry="12" fill="#ffd97d" opacity="0.34"/>
+    </g>
+    <g class="bless-1">
+      <polygon points="924,98 780,438 892,438" fill="url(#bless1)"/>
+      <polygon points="924,98 814,438 858,438" fill="url(#bless1)" opacity="0.72"/>
+      <ellipse cx="835" cy="433" rx="60" ry="11" fill="#5af2b2" opacity="0.32"/>
+    </g>
+    <g class="bless-2">
+      <polygon points="1048,122 812,438 926,438" fill="url(#bless2)"/>
+      <polygon points="1048,122 846,438 890,438" fill="url(#bless2)" opacity="0.72"/>
+      <ellipse cx="868" cy="434" rx="62" ry="11" fill="#f7c25c" opacity="0.34"/>
+    </g>
+    <g class="bless-3">
+      <polygon points="1182,168 842,438 956,438" fill="url(#bless3)"/>
+      <polygon points="1182,168 876,438 920,438" fill="url(#bless3)" opacity="0.72"/>
+      <ellipse cx="898" cy="435" rx="60" ry="11" fill="#f2b8f2" opacity="0.34"/>
+    </g>
+    <g class="bless-4">
+      <polygon points="1315,238 868,440 982,440" fill="url(#bless4)"/>
+      <polygon points="1315,238 902,440 946,440" fill="url(#bless4)" opacity="0.72"/>
+      <ellipse cx="925" cy="436" rx="62" ry="11" fill="#cfc6de" opacity="0.32"/>
+    </g>
+    <g class="bless-5">
+      <polygon points="285,238 618,440 732,440" fill="url(#bless5)"/>
+      <polygon points="285,238 652,440 696,440" fill="url(#bless5)" opacity="0.72"/>
+      <ellipse cx="675" cy="436" rx="62" ry="11" fill="#bba0f5" opacity="0.34"/>
+    </g>
+    <g class="bless-6">
+      <polygon points="418,168 646,438 758,438" fill="url(#bless6)"/>
+      <polygon points="418,168 680,438 724,438" fill="url(#bless6)" opacity="0.72"/>
+      <ellipse cx="702" cy="435" rx="60" ry="11" fill="#9bb8f5" opacity="0.34"/>
+    </g>
+    <g class="bless-7">
+      <polygon points="552,122 676,438 790,438" fill="url(#bless7)"/>
+      <polygon points="552,122 710,438 754,438" fill="url(#bless7)" opacity="0.72"/>
+      <ellipse cx="732" cy="434" rx="62" ry="11" fill="#cfe2ff" opacity="0.36"/>
+    </g>
+    <g class="bless-8">
+      <polygon points="676,98 708,438 820,438" fill="url(#bless8)"/>
+      <polygon points="676,98 742,438 786,438" fill="url(#bless8)" opacity="0.72"/>
+      <ellipse cx="765" cy="433" rx="60" ry="11" fill="#ff8f6b" opacity="0.32"/>
+    </g>
+  </g>
+
+  <!-- Subtle Gaze Ambient Background -->
+  <g class="hope-beams" opacity="0.55">
+    <polygon points="800,136 690,445 910,445" fill="url(#hopeBeam)"/>
+  </g>
+
+  <!-- === 8. RAHU (North Node — Realistic Smoke Planet With Cute Glowing Eyes) === -->
+  <g transform="translate(285, 238)">
+    <circle class="ack-5" cx="0" cy="0" r="44" fill="none" stroke="#d4c2ff" stroke-width="2" filter="url(#tinyGlow)"/>
+    <g class="bob-b">
+      <!-- Outer Swirling Volumetric Smoke Plumes -->
+      <g class="rahu-smoke-1" filter="url(#smokeBlur)">
+        <path d="M-52 -12 C-74 -42 -36 -72 4 -58 C34 -80 70 -44 50 -8 C78 24 40 64 8 52 C-28 74 -70 40 -52 -12 Z" fill="url(#rahuSmokeA)"/>
+        <circle cx="-34" cy="-22" r="22" fill="#68588f" opacity="0.46"/>
+        <circle cx="34" cy="22" r="20" fill="#4f4173" opacity="0.42"/>
+      </g>
+      <g class="rahu-smoke-2" filter="url(#smokeFine)">
+        <path d="M-42 20 C-62 -20 -22 -54 16 -46 C54 -50 62 -4 40 26 C42 58 -8 62 -42 20 Z" fill="url(#rahuSmokeB)"/>
+        <path d="M-30 -28 C-10 -46 22 -42 36 -18" fill="none" stroke="#c3b3f0" stroke-width="4" stroke-linecap="round" opacity="0.3"/>
+      </g>
+      <!-- Shadow Sphere & Internal Swirling Ash Vapor -->
+      <circle cx="0" cy="0" r="28" fill="none" stroke="#cbbcf7" stroke-width="1.8" opacity="0.52" filter="url(#tinyGlow)"/>
+      <circle cx="0" cy="0" r="26" fill="url(#rahuCore)"/>
+      <g clip-path="url(#rahuClip)" opacity="0.42" filter="url(#smokeFine)">
+        <path d="M-28 8 Q-4 -6 28 4" fill="none" stroke="#9d8ec7" stroke-width="6"/>
+        <path d="M-24 -12 Q6 0 26 -14" fill="none" stroke="#6f6094" stroke-width="5"/>
+      </g>
+      <!-- Sunlit Warm-Violet Rim Facing Surya (Right Side) -->
+      <path d="M14 -22 A26 26 0 0 1 21 15" fill="none" stroke="#e4d6ff" stroke-width="1.9" stroke-linecap="round" opacity="0.82"/>
+      <!-- Cute Glowing Lavender Eyes Looking Down-Right at the Kid -->
+      <g class="blink-3">
+        <ellipse cx="-6.5" cy="-1" rx="5.2" ry="6" fill="#2a1f42"/>
+        <ellipse cx="-6.5" cy="-1" rx="4.2" ry="5" fill="#e9dfff" filter="url(#tinyGlow)" opacity="0.45"/>
+        <ellipse cx="-4.6" cy="0.2" rx="3.4" ry="4.2" fill="#f3edff"/>
+        <circle cx="-3.6" cy="-1.4" r="1.4" fill="#ffffff"/>
+
+        <ellipse cx="9.5" cy="-1" rx="5.2" ry="6" fill="#2a1f42"/>
+        <ellipse cx="9.5" cy="-1" rx="4.2" ry="5" fill="#e9dfff" filter="url(#tinyGlow)" opacity="0.45"/>
+        <ellipse cx="11.4" cy="0.2" rx="3.4" ry="4.2" fill="#f3edff"/>
+        <circle cx="12.4" cy="-1.4" r="1.4" fill="#ffffff"/>
+      </g>
+      <!-- Soft Mysterious Cute Mouth -->
+      <path d="M-0.5 9.5 Q2 12 4.8 9.8" fill="none" stroke="#d9ccff" stroke-width="1.2" stroke-linecap="round" opacity="0.72"/>
+    </g>
+  </g>
+
+  <!-- === 7. SHANI (Saturn — Realistic Cassini Rings + Cute Serene Eyes) === -->
+  <g transform="translate(418, 168)">
+    <circle class="ack-6" cx="0" cy="0" r="44" fill="none" stroke="#c8dbff" stroke-width="1.8" filter="url(#tinyGlow)"/>
+    <g class="bob-a">
+      <circle cx="0" cy="0" r="56" fill="url(#saturnGlow)"/>
+      <g transform="rotate(-17)">
+        <!-- Back Ring (Outer + Inner + Cassini Division Gap) -->
+        <path d="M-50 0 A50 14 0 0 1 50 0" fill="none" stroke="#9eb6e8" stroke-width="6.5" opacity="0.34"/>
+        <path d="M-40 0 A40 11 0 0 1 40 0" fill="none" stroke="#c8d8f7" stroke-width="4" opacity="0.32"/>
+      </g>
+      <!-- Sphere & Subtle Atmospheric Bands -->
+      <circle cx="0" cy="0" r="24" fill="url(#saturnBody)"/>
+      <g clip-path="url(#saturnClip)" opacity="0.28">
+        <path d="M-26 -9 Q0 -4 26 -9" fill="none" stroke="#dbe7ff" stroke-width="3.5"/>
+        <path d="M-26 3 Q0 7 26 3" fill="none" stroke="#2c3a66" stroke-width="4"/>
+        <path d="M-26 12 Q0 16 26 12" fill="none" stroke="#9ab2e6" stroke-width="3"/>
+      </g>
+      <!-- Cute Serene Eyes Looking Down-Right at the Kid -->
+      <ellipse cx="-10" cy="5.5" rx="4" ry="2.2" fill="url(#blushWarm)"/>
+      <ellipse cx="14" cy="5.5" rx="4" ry="2.2" fill="url(#blushWarm)"/>
+      <g class="blink-2">
+        <ellipse cx="-5.5" cy="-1.5" rx="4.6" ry="5.4" fill="#182038"/>
+        <ellipse cx="-4.0" cy="-0.4" rx="2.6" ry="3.2" fill="#3a4c82"/>
+        <circle cx="-4.2" cy="-3.2" r="1.7" fill="#ffffff"/>
+        <circle cx="-2.4" cy="1.2" r="0.8" fill="#dbe8ff"/>
+
+        <ellipse cx="9.5" cy="-1.5" rx="4.6" ry="5.4" fill="#182038"/>
+        <ellipse cx="11.0" cy="-0.4" rx="2.6" ry="3.2" fill="#3a4c82"/>
+        <circle cx="10.8" cy="-3.2" r="1.7" fill="#ffffff"/>
+        <circle cx="12.6" cy="1.2" r="0.8" fill="#dbe8ff"/>
+      </g>
+      <path d="M0 6.5 Q2.2 8.8 4.4 6.6" fill="none" stroke="#1e2745" stroke-width="1.3" stroke-linecap="round" opacity="0.78"/>
+      <!-- Warm Rim Facing Surya -->
+      <path d="M13 -20 A24 24 0 0 1 19 14" fill="none" stroke="#fff0c4" stroke-width="1.2" stroke-linecap="round" opacity="0.65"/>
+      <!-- Front Ring with Realistic Cassini Gap -->
+      <g transform="rotate(-17)">
+        <path d="M-50 0 A50 14 0 0 0 50 0" fill="none" stroke="#d9e6ff" stroke-width="6.2" opacity="0.68"/>
+        <path d="M-43.5 0 A43.5 12 0 0 0 43.5 0" fill="none" stroke="#1e2642" stroke-width="1.4" opacity="0.78"/>
+        <path d="M-38 0 A38 10.5 0 0 0 38 0" fill="none" stroke="#ffeac2" stroke-width="2.6" opacity="0.48"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- === 2. CHANDRA (Moon — Realistic Cratered Silver Sphere + Dreamy Eyes) === -->
+  <g transform="translate(552, 122)">
+    <circle class="ack-7" cx="0" cy="0" r="39" fill="none" stroke="#e6f0ff" stroke-width="1.8" filter="url(#tinyGlow)"/>
+    <g class="bob-c">
+      <circle cx="0" cy="0" r="54" fill="url(#chandraGlow)"/>
+      <circle cx="0" cy="0" r="24" fill="url(#chandraBody)"/>
+      <!-- Subtle Realistic Lunar Maria & Craters -->
+      <g clip-path="url(#chandraClip)" opacity="0.32">
+        <ellipse cx="-11" cy="-9" rx="7" ry="5" fill="#7085ad"/>
+        <circle cx="13" cy="11" r="4.5" fill="#7f95bd"/>
+        <circle cx="-13" cy="11" r="3" fill="#5e7299"/>
+        <circle cx="10" cy="-12" r="3.2" fill="#8ca2cc"/>
+        <circle cx="-2" cy="15" r="2.2" fill="#7085ad"/>
+      </g>
+      <!-- Rosy Soft Cheeks -->
+      <ellipse cx="-11" cy="5.5" rx="4.2" ry="2.3" fill="url(#blushWarm)"/>
+      <ellipse cx="14" cy="5.5" rx="4.2" ry="2.3" fill="url(#blushWarm)"/>
+      <!-- Cute Dreamy Silver-Blue Eyes Looking Down-Right at the Kid -->
+      <g class="blink-4">
+        <ellipse cx="-6.5" cy="-1" rx="4.8" ry="5.5" fill="#232c45"/>
+        <ellipse cx="-5.2" cy="0.3" rx="2.7" ry="3.2" fill="#5a76ad"/>
+        <circle cx="-5.8" cy="-2.8" r="1.8" fill="#ffffff"/>
+        <circle cx="-3.6" cy="1.6" r="0.85" fill="#ffffff"/>
+
+        <ellipse cx="8.5" cy="-1" rx="4.8" ry="5.5" fill="#232c45"/>
+        <ellipse cx="9.8" cy="0.3" rx="2.7" ry="3.2" fill="#5a76ad"/>
+        <circle cx="9.2" cy="-2.8" r="1.8" fill="#ffffff"/>
+        <circle cx="11.4" cy="1.6" r="0.85" fill="#ffffff"/>
+      </g>
+      <path d="M-1.5 7 Q1.2 9.8 4 7" fill="none" stroke="#313d5e" stroke-width="1.3" stroke-linecap="round" opacity="0.8"/>
+      <!-- Warm Golden Rim Light From Surya -->
+      <path d="M13 -20 A24 24 0 0 1 20 12" fill="none" stroke="#fff4d1" stroke-width="1.4" stroke-linecap="round" opacity="0.72"/>
+    </g>
+  </g>
+
+  <!-- === 3. MANGALA (Mars — Realistic Dusty Rust + Polar Cap + Brave Cute Eyes) === -->
+  <g transform="translate(676, 98)">
+    <circle class="ack-8" cx="0" cy="0" r="33" fill="none" stroke="#ffad8a" stroke-width="1.8" filter="url(#tinyGlow)"/>
+    <g class="bob-b">
+      <circle cx="0" cy="0" r="44" fill="url(#marsGlow)"/>
+      <circle cx="0" cy="0" r="20" fill="url(#marsBody)"/>
+      <!-- Subtle Polar Ice Cap & Surface Patches -->
+      <g clip-path="url(#marsClip)">
+        <ellipse cx="-2" cy="-19" rx="9" ry="4" fill="#ffe8db" opacity="0.52"/>
+        <path d="M-18 6 Q-4 2 8 10 Q15 14 20 10 L20 20 L-20 20 Z" fill="#6b1a18" opacity="0.28"/>
+        <circle cx="-11" cy="-6" r="3" fill="#82221c" opacity="0.35"/>
+      </g>
+      <ellipse cx="-9.5" cy="4.8" rx="3.4" ry="1.9" fill="url(#blushWarm)"/>
+      <ellipse cx="11" cy="4.8" rx="3.4" ry="1.9" fill="url(#blushWarm)"/>
+      <!-- Cute Warm Determined Eyes Looking Down-Right at the Kid -->
+      <g class="blink-1">
+        <ellipse cx="-5.5" cy="-1" rx="4.2" ry="4.9" fill="#2e1010"/>
+        <ellipse cx="-4.6" cy="0.4" rx="2.3" ry="2.8" fill="#a83b28"/>
+        <circle cx="-5.2" cy="-2.7" r="1.5" fill="#ffffff"/>
+        <circle cx="-3.3" cy="1.5" r="0.75" fill="#ffe5d6"/>
+
+        <ellipse cx="7.5" cy="-1" rx="4.2" ry="4.9" fill="#2e1010"/>
+        <ellipse cx="8.4" cy="0.4" rx="2.3" ry="2.8" fill="#a83b28"/>
+        <circle cx="7.8" cy="-2.7" r="1.5" fill="#ffffff"/>
+        <circle cx="9.7" cy="1.5" r="0.75" fill="#ffe5d6"/>
+      </g>
+      <path d="M-1.2 6 Q1 8 3.2 6" fill="none" stroke="#3d1414" stroke-width="1.2" stroke-linecap="round" opacity="0.82"/>
+      <path d="M11 -16 A20 20 0 0 1 16 11" fill="none" stroke="#ffe1b0" stroke-width="1.2" stroke-linecap="round" opacity="0.68"/>
+    </g>
+  </g>
+
+  <!-- === 1. SURYA (Sun — Realistic Radiant Solar Star + Heartwarming Cute Eyes) === -->
+  <g transform="translate(800, 134)">
+    <circle class="ack-0" cx="0" cy="0" r="56" fill="none" stroke="#ffe7a3" stroke-width="2.2" filter="url(#tinyGlow)"/>
+    <g class="surya-rays" opacity="0.72">
+      <path d="M0 0 L98 -12 L98 12 Z" fill="url(#suryaRay)"/>
+      <path d="M0 0 L76 -76 L88 -60 Z" fill="url(#suryaRay)"/>
+      <path d="M0 0 L12 -98 L-12 -98 Z" fill="url(#suryaRay)"/>
+      <path d="M0 0 L-76 -76 L-60 -88 Z" fill="url(#suryaRay)"/>
+      <path d="M0 0 L-98 12 L-98 -12 Z" fill="url(#suryaRay)"/>
+      <path d="M0 0 L-76 76 L-88 60 Z" fill="url(#suryaRay)"/>
+      <path d="M0 0 L-12 98 L12 98 Z" fill="url(#suryaRay)"/>
+      <path d="M0 0 L76 76 L60 88 Z" fill="url(#suryaRay)"/>
+    </g>
+    <circle class="surya-pulse" cx="0" cy="0" r="88" fill="url(#suryaHalo)"/>
+    <!-- Delicate Solar Flare Corona Loops -->
+    <circle cx="0" cy="0" r="42" fill="#ffc95c" opacity="0.48" filter="url(#softGlow)"/>
+    <circle cx="0" cy="0" r="36" fill="url(#suryaDisc)"/>
+    <!-- Subtle Warm Granulation Highlight -->
+    <ellipse cx="-14" cy="-14" rx="12" ry="7" fill="#ffffff" opacity="0.28" transform="rotate(-28 -14 -14)" filter="url(#smokeFine)"/>
+    <ellipse cx="16" cy="-10" rx="8" ry="4" fill="#ffe89c" opacity="0.24" filter="url(#smokeFine)"/>
+
+    <!-- Cute Warm Rosy Cheeks -->
+    <ellipse cx="-16" cy="7.5" rx="6.2" ry="3.4" fill="url(#blushWarm)"/>
+    <ellipse cx="16" cy="7.5" rx="6.2" ry="3.4" fill="url(#blushWarm)"/>
+
+    <!-- Sparkling Loving Solar Eyes Looking Straight Down at the Kid -->
+    <g class="blink-5">
+      <ellipse cx="-10" cy="-1" rx="6.4" ry="7.4" fill="#4a1d06"/>
+      <ellipse cx="-10" cy="1.2" rx="3.8" ry="4.4" fill="#b84a10"/>
+      <circle cx="-11.6" cy="-3.4" r="2.5" fill="#ffffff"/>
+      <circle cx="-8.0" cy="2.6" r="1.15" fill="#fff3c9"/>
+
+      <ellipse cx="10" cy="-1" rx="6.4" ry="7.4" fill="#4a1d06"/>
+      <ellipse cx="10" cy="1.2" rx="3.8" ry="4.4" fill="#b84a10"/>
+      <circle cx="8.4" cy="-3.4" r="2.5" fill="#ffffff"/>
+      <circle cx="12.0" cy="2.6" r="1.15" fill="#fff3c9"/>
+    </g>
+    <!-- Gentle Hopeful Smile -->
+    <path d="M-4.8 10 Q0 14.5 4.8 10" fill="none" stroke="#632609" stroke-width="1.8" stroke-linecap="round" opacity="0.88"/>
+  </g>
+
+  <!-- === 4. BUDHA (Mercury — Emerald Jade Mist + Curious Cute Eyes) === -->
+  <g transform="translate(924, 98)">
+    <circle class="ack-1" cx="0" cy="0" r="32" fill="none" stroke="#85ffc8" stroke-width="1.8" filter="url(#tinyGlow)"/>
+    <g class="bob-a">
+      <circle cx="0" cy="0" r="42" fill="url(#budhaGlow)"/>
+      <circle cx="0" cy="0" r="19" fill="url(#budhaBody)"/>
+      <g clip-path="url(#budhaClip)" opacity="0.32">
+        <path d="M-20 -6 Q0 -1 20 -8" fill="none" stroke="#b8ffe0" stroke-width="3"/>
+        <path d="M-18 8 Q2 12 20 5" fill="none" stroke="#0f4739" stroke-width="3.5"/>
+      </g>
+      <ellipse cx="-11" cy="4.8" rx="3.2" ry="1.8" fill="url(#blushWarm)"/>
+      <ellipse cx="9.5" cy="4.8" rx="3.2" ry="1.8" fill="url(#blushWarm)"/>
+      <!-- Cute Sparkling Jade Eyes Looking Down-Left at the Kid -->
+      <g class="blink-3">
+        <ellipse cx="-7.5" cy="-1" rx="4.1" ry="4.8" fill="#0d2b24"/>
+        <ellipse cx="-8.4" cy="0.4" rx="2.2" ry="2.7" fill="#2aa87c"/>
+        <circle cx="-8.2" cy="-2.6" r="1.45" fill="#ffffff"/>
+        <circle cx="-6.3" cy="1.5" r="0.7" fill="#d9ffed"/>
+
+        <ellipse cx="5.5" cy="-1" rx="4.1" ry="4.8" fill="#0d2b24"/>
+        <ellipse cx="4.6" cy="0.4" rx="2.2" ry="2.7" fill="#2aa87c"/>
+        <circle cx="4.8" cy="-2.6" r="1.45" fill="#ffffff"/>
+        <circle cx="6.7" cy="1.5" r="0.7" fill="#d9ffed"/>
+      </g>
+      <path d="M-3.2 6 Q-1 8 1.2 6" fill="none" stroke="#0e332a" stroke-width="1.2" stroke-linecap="round" opacity="0.82"/>
+      <path d="M-11 -15 A19 19 0 0 0 -15 11" fill="none" stroke="#fff3c9" stroke-width="1.2" stroke-linecap="round" opacity="0.65"/>
+    </g>
+  </g>
+
+  <!-- === 5. BRIHASPATI (Jupiter — Realistic Cloud Bands + Red Spot + Kind Cute Eyes) === -->
+  <g transform="translate(1048, 122)">
+    <circle class="ack-2" cx="0" cy="0" r="46" fill="none" stroke="#ffe399" stroke-width="1.9" filter="url(#tinyGlow)"/>
+    <g class="bob-c">
+      <circle cx="0" cy="0" r="62" fill="url(#jupiterGlow)"/>
+      <circle cx="0" cy="0" r="30" fill="url(#jupiterBase)"/>
+      <!-- Swirling Atmospheric Bands & Great Red Spot -->
+      <g clip-path="url(#jupiterClip)">
+        <path d="M-32 -16 Q0 -11 32 -17" fill="none" stroke="#a16025" stroke-width="5.5" opacity="0.52"/>
+        <path d="M-32 -7 Q0 -3 32 -8" fill="none" stroke="#fff3cf" stroke-width="4" opacity="0.44"/>
+        <path d="M-32 4 Q0 9 32 3" fill="none" stroke="#8f4d1d" stroke-width="5" opacity="0.42"/>
+        <path d="M-32 15 Q0 19 32 14" fill="none" stroke="#f5d493" stroke-width="4" opacity="0.38"/>
+        <ellipse cx="14" cy="14" rx="7" ry="4" fill="#c95b38" opacity="0.62"/>
+        <circle cx="0" cy="0" r="30" fill="url(#jupiterShade)"/>
+      </g>
+      <ellipse cx="-14" cy="6.5" rx="4.6" ry="2.4" fill="url(#blushWarm)"/>
+      <ellipse cx="11" cy="6.5" rx="4.6" ry="2.4" fill="url(#blushWarm)"/>
+      <!-- Cute Wise Warm Eyes Looking Down-Left at the Kid -->
+      <g class="blink-1">
+        <ellipse cx="-9.5" cy="-1.5" rx="5.2" ry="6" fill="#3b1d0c"/>
+        <ellipse cx="-10.8" cy="0" rx="3" ry="3.5" fill="#9c561e"/>
+        <circle cx="-10.6" cy="-3.4" r="1.95" fill="#ffffff"/>
+        <circle cx="-8.4" cy="1.8" r="0.9" fill="#fff0c9"/>
+
+        <ellipse cx="6.5" cy="-1.5" rx="5.2" ry="6" fill="#3b1d0c"/>
+        <ellipse cx="5.2" cy="0" rx="3" ry="3.5" fill="#9c561e"/>
+        <circle cx="5.4" cy="-3.4" r="1.95" fill="#ffffff"/>
+        <circle cx="7.6" cy="1.8" r="0.9" fill="#fff0c9"/>
+      </g>
+      <path d="M-4.6 8 Q-1.5 11.4 1.6 8" fill="none" stroke="#4f260e" stroke-width="1.5" stroke-linecap="round" opacity="0.86"/>
+      <path d="M-16 -25 A30 30 0 0 0 -24 16" fill="none" stroke="#fff2c4" stroke-width="1.5" stroke-linecap="round" opacity="0.68"/>
+    </g>
+  </g>
+
+  <!-- === 6. SHUKRA (Venus — Pearly Rose Clouds + Sparkling Sweet Eyes) === -->
+  <g transform="translate(1182, 168)">
+    <circle class="ack-3" cx="0" cy="0" r="36" fill="none" stroke="#ffd9f5" stroke-width="1.8" filter="url(#tinyGlow)"/>
+    <g class="bob-b">
+      <circle cx="0" cy="0" r="48" fill="url(#venusGlow)"/>
+      <path class="venus-sparkle" d="M0 -38 L3.2 -3.2 L38 0 L3.2 3.2 L0 38 L-3.2 3.2 L-38 0 L-3.2 -3.2 Z" fill="#fff7fd" opacity="0.56"/>
+      <circle cx="0" cy="0" r="21" fill="url(#venusBody)"/>
+      <g clip-path="url(#venusClip)" opacity="0.34">
+        <path d="M-22 -8 Q0 -2 22 -10" fill="none" stroke="#ffffff" stroke-width="4"/>
+        <path d="M-22 8 Q0 14 22 6" fill="none" stroke="#a66ca8" stroke-width="4"/>
+      </g>
+      <ellipse cx="-11.5" cy="5" rx="3.8" ry="2.1" fill="url(#blushWarm)"/>
+      <ellipse cx="9.5" cy="5" rx="3.8" ry="2.1" fill="url(#blushWarm)"/>
+      <!-- Cute Luminous Rose Eyes With Subtle Tiny Lashes -->
+      <g class="blink-2">
+        <path d="M-11.8 -5.2 L-13.6 -7.2 M-8 -6 L-8.6 -8.4" stroke="#3b1b3d" stroke-width="1.1" stroke-linecap="round"/>
+        <ellipse cx="-7.8" cy="-1" rx="4.4" ry="5.1" fill="#38183b"/>
+        <ellipse cx="-9" cy="0.3" rx="2.5" ry="3" fill="#b567b8"/>
+        <circle cx="-8.8" cy="-2.8" r="1.65" fill="#ffffff"/>
+        <circle cx="-6.8" cy="1.5" r="0.8" fill="#ffe8fb"/>
+
+        <path d="M9.6 -5.2 L11.4 -7.2 M5.8 -6 L6.4 -8.4" stroke="#3b1b3d" stroke-width="1.1" stroke-linecap="round"/>
+        <ellipse cx="5.8" cy="-1" rx="4.4" ry="5.1" fill="#38183b"/>
+        <ellipse cx="4.6" cy="0.3" rx="2.5" ry="3" fill="#b567b8"/>
+        <circle cx="4.8" cy="-2.8" r="1.65" fill="#ffffff"/>
+        <circle cx="6.8" cy="1.5" r="0.8" fill="#ffe8fb"/>
+      </g>
+      <path d="M-3.4 6.5 Q-1 8.8 1.4 6.5" fill="none" stroke="#4a214f" stroke-width="1.25" stroke-linecap="round" opacity="0.82"/>
+      <path d="M-12 -17 A21 21 0 0 0 -17 12" fill="none" stroke="#fff4d6" stroke-width="1.3" stroke-linecap="round" opacity="0.72"/>
+    </g>
+  </g>
+
+  <!-- === 9. KETU (South Node — Realistic Smoke Comet Planet + Cute Serene Eyes) === -->
+  <g transform="translate(1315, 238)">
+    <circle class="ack-4" cx="0" cy="0" r="42" fill="none" stroke="#e4dcf5" stroke-width="2" filter="url(#tinyGlow)"/>
+    <g class="bob-a">
+      <!-- Realistic Multi-Layered Billowing Ash-Indigo Smoke Comet Tail -->
+      <g class="ketu-smoke-tail" filter="url(#smokeBlur)">
+        <path d="M-12 -24 C38 -32 88 -8 138 20 C168 38 192 46 218 56 C164 60 112 50 66 38 C26 28 -10 22 -16 18 Z" fill="url(#ketuTailA)"/>
+        <path d="M0 -10 C42 -4 88 18 148 34 C112 42 58 32 8 18 Z" fill="#b8aec9" opacity="0.36"/>
+        <circle cx="60" cy="10" r="20" fill="#7c7394" opacity="0.34"/>
+        <circle cx="110" cy="28" r="22" fill="#59506e" opacity="0.26"/>
+      </g>
+      <circle cx="0" cy="0" r="26" fill="none" stroke="#d4cce6" stroke-width="1.7" opacity="0.48" filter="url(#tinyGlow)"/>
+      <circle cx="0" cy="0" r="24" fill="url(#ketuCore)"/>
+      <g clip-path="url(#ketuClip)" opacity="0.38" filter="url(#smokeFine)">
+        <path d="M-24 6 Q0 -8 24 8" fill="none" stroke="#9e95b3" stroke-width="5"/>
+      </g>
+      <!-- Sunlit Rim Facing Surya (Left Side) -->
+      <path d="M-16 17 A24 24 0 0 1 -13 -20" fill="none" stroke="#ede6fa" stroke-width="1.8" stroke-linecap="round" opacity="0.78"/>
+      <!-- Cute Serene Glowing Silver-Ash Eyes Looking Down-Left at the Kid -->
+      <g class="blink-4">
+        <ellipse cx="-9.5" cy="-1" rx="4.9" ry="5.6" fill="#2c243b"/>
+        <ellipse cx="-9.5" cy="-1" rx="3.9" ry="4.6" fill="#eee8fa" filter="url(#tinyGlow)" opacity="0.42"/>
+        <ellipse cx="-11.2" cy="0.2" rx="3.2" ry="3.9" fill="#f7f4ff"/>
+        <circle cx="-12.1" cy="-1.3" r="1.35" fill="#ffffff"/>
+
+        <ellipse cx="6.2" cy="-1" rx="4.9" ry="5.6" fill="#2c243b"/>
+        <ellipse cx="6.2" cy="-1" rx="3.9" ry="4.6" fill="#eee8fa" filter="url(#tinyGlow)" opacity="0.42"/>
+        <ellipse cx="4.5" cy="0.2" rx="3.2" ry="3.9" fill="#f7f4ff"/>
+        <circle cx="3.6" cy="-1.3" r="1.35" fill="#ffffff"/>
+      </g>
+      <path d="M-4.6 9 Q-2 11.2 0.6 9.2" fill="none" stroke="#ded6ed" stroke-width="1.15" stroke-linecap="round" opacity="0.72"/>
+    </g>
+  </g>
+
+  <!-- Distant Cosmic Rolling Hills -->
+  <path d="M-20 462 Q220 412 460 442 Q690 470 800 444 Q950 410 1190 448 Q1410 478 1620 436 L1620 900 L-20 900 Z" fill="url(#farHill)" opacity="0.92"/>
+
+  <!-- Foreground Hilltop Where the Kid Stands -->
+  <path d="M-30 502 C220 462 490 434 800 426 C1110 434 1380 462 1630 502 L1630 900 L-30 900 Z" fill="url(#foreHill)"/>
+  <path d="M220 468 C430 440 620 429 800 426 C980 429 1170 440 1380 468" fill="none" stroke="url(#hillRim)" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Swaying Grass -->
+  <g transform="translate(722, 431)">
+    <g class="grass-sway" stroke="#151020" stroke-linecap="round" fill="none">
+      <path d="M0 0 Q-8 -18 -14 -32" stroke-width="2.4"/>
+      <path d="M10 1 Q5 -14 3 -26" stroke-width="2.0"/>
+      <path d="M18 0 Q20 -12 25 -22" stroke-width="1.8"/>
+      <circle cx="-14" cy="-33" r="1.9" fill="#ffe29e" stroke="none" opacity="0.72"/>
+    </g>
+  </g>
+  <g transform="translate(876, 431)">
+    <g class="grass-sway" stroke="#151020" stroke-linecap="round" fill="none">
+      <path d="M0 0 Q9 -18 16 -32" stroke-width="2.4"/>
+      <path d="M-9 1 Q-4 -14 1 -26" stroke-width="2.0"/>
+      <circle cx="16" cy="-33" r="1.9" fill="#d9ccff" stroke="none" opacity="0.72"/>
+    </g>
+  </g>
+
+  <!-- THE KID WALKING ALONG THE HILLTOP EVERY 10s, TURNING, AND MAKING THE HOPE POSE -->
+  <g transform="translate(800, 432)">
+    <g class="kid-walk">
+      <g class="kid-bob">
+        <g transform="scale(1.22)">
+          <ellipse cx="4" cy="-76" rx="34" ry="46" fill="#ffd98a" opacity="0.18" filter="url(#kidHalo)"/>
+          <ellipse cx="0" cy="1" rx="22" ry="4" fill="#07050d" opacity="0.9"/>
+          <g class="kid-turn">
+            <!-- Invisible symmetric anchor so fill-box pivot is exact at (0,0) between boots -->
+            <rect x="-90" y="-125" width="180" height="130" fill="#000000" fill-opacity="0"/>
+            <path class="scarf-tail-2" d="M-10 -74 C-26 -72 -42 -62 -58 -56 C-52 -52 -48 -48 -60 -44 C-40 -48 -24 -58 -8 -66 Z" fill="#171124"/>
+            <g class="scarf-wave">
+              <path d="M-12 -78 C-28 -79 -46 -71 -64 -74 C-74 -75 -80 -71 -84 -68 C-76 -64 -70 -61 -80 -56 C-64 -59 -46 -63 -28 -68 C-20 -70 -14 -70 -8 -70 Z" fill="#1d152d"/>
+              <path d="M-12 -78 C-28 -79 -46 -71 -64 -74 C-72 -75 -78 -72 -82 -69" fill="none" stroke="#ffd885" stroke-width="1.2" stroke-linecap="round" opacity="0.76"/>
+            </g>
+            <!-- Walking Back Leg (symmetric hip anchor at -6,-38) -->
+            <g class="leg-back">
+              <circle cx="-6" cy="-38" r="42" fill="#000000" fill-opacity="0"/>
+              <g fill="#0e0b16">
+                <path d="M-11 -40 L-13 -4 L-6 -4 L-2 -40 Z"/>
+                <path d="M-14 -5 C-14 -8 -7 -8 -4 -5 L1 -3 C3 -2 2 1 -1 1 L-14 1 Z"/>
+              </g>
+            </g>
+            <!-- Walking Front Leg (symmetric hip anchor at 7,-38) -->
+            <g class="leg-front">
+              <circle cx="7" cy="-38" r="42" fill="#000000" fill-opacity="0"/>
+              <g fill="#0e0b16">
+                <path d="M2 -40 L8 -3 L16 -3 L12 -40 Z"/>
+                <path d="M7 -5 C8 -8 14 -8 18 -5 L24 -2 C26 -1 25 2 22 2 L7 2 Z"/>
+              </g>
+            </g>
+            <!-- Cozy Jacket / Hoodie Torso & Back Arm -->
+            <g fill="#0e0b16">
+              <path d="M-14 -38 C-17 -48 -17 -62 -15 -72 C-14 -76 -11 -79 -6 -79 L9 -78 C14 -77 17 -73 16 -67 C15 -56 14 -45 14 -37 C6 -34 -6 -34 -14 -38 Z"/>
+              <path d="M-14 -73 C-21 -74 -23 -82 -16 -85 C-12 -87 -8 -84 -7 -78 Z"/>
+              <path d="M-12 -72 C-18 -62 -19 -51 -16 -42 C-14 -38 -9 -40 -10 -44 C-12 -52 -11 -60 -7 -68 Z"/>
+              <path d="M-8 -76 L6 -77 L7 -86 L-6 -85 Z"/>
+              <path d="M-13 -77 C-4 -81 7 -80 13 -76 C14 -73 12 -70 7 -69 C-2 -68 -10 -70 -14 -73 Z"/>
+            </g>
+            <!-- Animated Hopeful Raised Arm (swings gently down while walking!) -->
+            <g class="kid-arm">
+              <circle cx="11" cy="-69" r="34" fill="#000000" fill-opacity="0"/>
+              <g fill="#0e0b16">
+                <path d="M10 -72 C19 -76 26 -84 32 -95 C34 -99 38 -97 36 -92 C29 -80 21 -70 11 -64 Z"/>
+                <path d="M32 -94 C34 -99 36 -103 39 -102 C41 -101 39 -96 38 -94 C41 -97 43 -97 43 -94 C43 -92 39 -90 37 -90 C39 -89 41 -87 40 -86 C38 -85 34 -88 32 -92 Z"/>
+              </g>
+              <path d="M12 -72 C20 -77 27 -85 33 -96 C36 -100 38 -102 39 -101" fill="none" stroke="#ffe9b3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+            </g>
+            <!-- Animated Kid Head -->
+            <g class="kid-head">
+              <circle cx="0" cy="-83" r="34" fill="#000000" fill-opacity="0"/>
+              <g transform="translate(0, -83) rotate(-20)" fill="#0e0b16">
+                <path d="M-6 2 C-12 0 -16 -5 -16 -12 C-16 -20 -10 -27 0 -27 C8 -27 13 -22 14 -16 L15 -12 L18 -9 C19 -8 18 -6 15 -6 L14 -4 C14 -1 12 0 10 0 C8 1 4 2 -6 2 Z"/>
+                <path d="M-16 -10 C-19 -14 -18 -20 -14 -24 C-16 -26 -14 -30 -9 -28 C-9 -33 -4 -34 1 -30 C5 -34 11 -31 12 -25 C15 -26 17 -22 14 -19 C11 -22 6 -23 1 -22 C-5 -21 -11 -16 -13 -9 Z"/>
+                <path d="M-2 -31 C4 -33 10 -30 12 -25 C14 -24 15 -22 13 -20 C14 -18 14 -15 15 -12 L18 -9 C18 -8 17 -6 15 -6 L14 -3 C13 -1 11 0 9 0" fill="none" stroke="#ffe7aa" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.96"/>
+              </g>
+            </g>
+            <!-- Rim Light -->
+            <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M-13 -77 C-4 -80 7 -79 13 -76" stroke="#d9ccff" stroke-width="1.15" opacity="0.72"/>
+              <path d="M13 -75 C16 -73 17 -69 16 -65 C15 -56 14 -46 14 -37" stroke="#ffd885" stroke-width="1.25" opacity="0.82"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Ascending Hope Motes -->
+  <g filter="url(#tinyGlow)">
+    <circle class="mote-1" cx="760" cy="405" r="2.2" fill="#ffe7a3"/>
+    <circle class="mote-2" cx="842" cy="402" r="2.0" fill="#d9ccff"/>
+    <circle class="mote-3" cx="798" cy="378" r="1.8" fill="#fff2cc"/>
+    <circle class="mote-1" cx="695" cy="395" r="1.8" fill="#c9b4ff"/>
+    <circle class="mote-2" cx="905" cy="392" r="1.9" fill="#ffd27d"/>
+    <circle class="mote-3" cx="745" cy="335" r="1.6" fill="#ffdf94"/>
+    <circle class="mote-1" cx="858" cy="322" r="1.6" fill="#e6dcff"/>
+    <circle class="mote-2" cx="802" cy="285" r="2.0" fill="#fff2cc"/>
+  </g>
+</svg>

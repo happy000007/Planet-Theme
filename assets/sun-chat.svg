@@ -1,0 +1,674 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="cSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#05050b"/>
+      <stop offset="30%" stop-color="#0c0b18"/>
+      <stop offset="68%" stop-color="#151123"/>
+      <stop offset="100%" stop-color="#0c0b14"/>
+    </linearGradient>
+
+    <radialGradient id="cNebula" cx="800" cy="185" r="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffb85c" stop-opacity="0.18"/>
+      <stop offset="35%" stop-color="#5d378c" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#05050b" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="cRahuMist" cx="250" cy="235" r="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c6ba6" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#3c3059" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#05050b" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="cKetuMist" cx="1350" cy="235" r="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b829e" stop-opacity="0.3"/>
+      <stop offset="55%" stop-color="#453b54" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#05050b" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Realistic Surya-Lit Gradients -->
+    <radialGradient id="cSuryaHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffef5" stop-opacity="0.98"/>
+      <stop offset="30%" stop-color="#ffd978" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#ff6b2b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cSuryaDisc" cx="50%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#fffef0"/>
+      <stop offset="50%" stop-color="#ffe58f"/>
+      <stop offset="82%" stop-color="#ffa93b"/>
+      <stop offset="100%" stop-color="#cc4c18"/>
+    </radialGradient>
+
+    <radialGradient id="cChandraBody" cx="72%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="42%" stop-color="#e1ecff"/>
+      <stop offset="75%" stop-color="#96abcc"/>
+      <stop offset="100%" stop-color="#3a4561"/>
+    </radialGradient>
+    <radialGradient id="cMarsBody" cx="74%" cy="42%" r="74%">
+      <stop offset="0%" stop-color="#ffbf94"/>
+      <stop offset="40%" stop-color="#e6643f"/>
+      <stop offset="74%" stop-color="#a32f22"/>
+      <stop offset="100%" stop-color="#3b1114"/>
+    </radialGradient>
+    <radialGradient id="cBudhaBody" cx="26%" cy="42%" r="74%">
+      <stop offset="0%" stop-color="#d9ffea"/>
+      <stop offset="38%" stop-color="#4de0a0"/>
+      <stop offset="72%" stop-color="#1a7d5e"/>
+      <stop offset="100%" stop-color="#0b2b27"/>
+    </radialGradient>
+    <radialGradient id="cJupBase" cx="28%" cy="42%" r="76%">
+      <stop offset="0%" stop-color="#fff4cf"/>
+      <stop offset="40%" stop-color="#ebb66a"/>
+      <stop offset="74%" stop-color="#ad6b2f"/>
+      <stop offset="100%" stop-color="#422212"/>
+    </radialGradient>
+    <radialGradient id="cVenusBody" cx="26%" cy="40%" r="74%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="42%" stop-color="#fae1f4"/>
+      <stop offset="76%" stop-color="#c48cbf"/>
+      <stop offset="100%" stop-color="#4a284f"/>
+    </radialGradient>
+    <radialGradient id="cSatBody" cx="72%" cy="42%" r="74%">
+      <stop offset="0%" stop-color="#dde8ff"/>
+      <stop offset="40%" stop-color="#879ed1"/>
+      <stop offset="74%" stop-color="#47588a"/>
+      <stop offset="100%" stop-color="#181f38"/>
+    </radialGradient>
+
+    <radialGradient id="cRahuCore" cx="68%" cy="44%" r="72%">
+      <stop offset="0%" stop-color="#3c3059"/>
+      <stop offset="52%" stop-color="#151022"/>
+      <stop offset="100%" stop-color="#030206"/>
+    </radialGradient>
+    <radialGradient id="cRahuSmoke" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a898d4" stop-opacity="0.54"/>
+      <stop offset="55%" stop-color="#5a4980" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1e1730" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="cKetuCore" cx="32%" cy="44%" r="72%">
+      <stop offset="0%" stop-color="#453c52"/>
+      <stop offset="52%" stop-color="#181321"/>
+      <stop offset="100%" stop-color="#030206"/>
+    </radialGradient>
+    <linearGradient id="cKetuTail" x1="0" y1="0" x2="1" y2="0.45">
+      <stop offset="0%" stop-color="#cfc6de" stop-opacity="0.5"/>
+      <stop offset="48%" stop-color="#6e6385" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#100c18" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="cBlush" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff857a" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#ff857a" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- 9 Planet Blessing Ray Gradients (Chat Coordinates) -->
+    <linearGradient id="cBless0" x1="800" y1="120" x2="800" y2="758" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff6c7" stop-opacity="0.44"/>
+      <stop offset="65%" stop-color="#ffbf54" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffbf54" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="cBless1" x1="932" y1="96" x2="835" y2="758" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d4ffea" stop-opacity="0.4"/>
+      <stop offset="65%" stop-color="#45e0a0" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#45e0a0" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="cBless2" x1="1066" y1="118" x2="868" y2="758" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff2c4" stop-opacity="0.42"/>
+      <stop offset="65%" stop-color="#f0ad42" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#f0ad42" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="cBless3" x1="1208" y1="162" x2="898" y2="758" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff0fc" stop-opacity="0.42"/>
+      <stop offset="65%" stop-color="#e6a0e6" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#e6a0e6" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="cBless4" x1="1350" y1="235" x2="925" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f4effa" stop-opacity="0.38"/>
+      <stop offset="65%" stop-color="#aba0c2" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#aba0c2" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="cBless5" x1="250" y1="235" x2="675" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#efe6ff" stop-opacity="0.4"/>
+      <stop offset="65%" stop-color="#9e82d9" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#9e82d9" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="cBless6" x1="392" y1="162" x2="702" y2="758" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e3ecff" stop-opacity="0.4"/>
+      <stop offset="65%" stop-color="#7c9ce8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#7c9ce8" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="cBless7" x1="534" y1="118" x2="732" y2="758" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5f9ff" stop-opacity="0.44"/>
+      <stop offset="65%" stop-color="#a8c6f5" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#a8c6f5" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="cBless8" x1="668" y1="96" x2="765" y2="758" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffd8c4" stop-opacity="0.4"/>
+      <stop offset="65%" stop-color="#eb6844" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#eb6844" stop-opacity="0.02"/>
+    </linearGradient>
+    <filter id="cBlessBlur" x="-30%" y="-20%" width="160%" height="140%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+
+    <linearGradient id="cHopeBeam" x1="800" y1="120" x2="800" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffe6a8" stop-opacity="0.1"/>
+      <stop offset="65%" stop-color="#c9b4ff" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#ffe09e" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="cHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#110e1a"/>
+      <stop offset="100%" stop-color="#0b0912"/>
+    </linearGradient>
+    <linearGradient id="cHillRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b7ab8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#c9b4ff" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#ffe29e" stop-opacity="0.72"/>
+      <stop offset="65%" stop-color="#c9b4ff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8b7ab8" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="cJupClip"><circle cx="0" cy="0" r="24"/></clipPath>
+    <clipPath id="cMoonClip"><circle cx="0" cy="0" r="20"/></clipPath>
+
+    <filter id="cSmoke" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="cGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="cTiny" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
+  </defs>
+
+  <style>
+    .cr-pulse { transform-box: fill-box; transform-origin: center center; animation: cPulse 7.5s ease-in-out infinite; }
+    .cr-rahu-1 { transform-box: fill-box; transform-origin: center center; animation: cSpinCW 36s linear infinite; }
+    .cr-rahu-2 { transform-box: fill-box; transform-origin: center center; animation: cSpinCCW 44s linear infinite; }
+    .cr-ketu-tail { transform-box: fill-box; transform-origin: 10% 34%; animation: cTail 8.5s ease-in-out infinite; }
+    .cr-star-1 { animation: cTwinkle 4.5s ease-in-out infinite; }
+    .cr-star-2 { animation: cTwinkle 5.8s ease-in-out infinite 1.6s; }
+    .cr-blink-1 { transform-box: fill-box; transform-origin: center center; animation: cBlink 6s ease-in-out infinite 0.5s; }
+    .cr-blink-2 { transform-box: fill-box; transform-origin: center center; animation: cBlink 7.2s ease-in-out infinite 2.2s; }
+    .cr-blink-3 { transform-box: fill-box; transform-origin: center center; animation: cBlink 8s ease-in-out infinite 3.8s; }
+    .cr-scarf { transform-box: fill-box; transform-origin: 96% 18%; animation: cScarf 5s ease-in-out infinite; }
+    .cr-mote { animation: cRise 16s ease-in-out infinite; }
+    .cr-mote-2 { animation: cRise 19s ease-in-out infinite 4s; }
+
+    /* 90s Synchronized Kid Walk, Turn, Gaze and Hope Pose Cycle (10s per planet x 9 planets) */
+    .ckid-walk { animation: cKidWalk90 90s ease-in-out infinite; }
+    .ckid-bob { animation: cKidBob90 90s ease-in-out infinite; }
+    .cleg-front { transform-box: fill-box; transform-origin: 50% 50%; animation: cLegF90 90s ease-in-out infinite; }
+    .cleg-back { transform-box: fill-box; transform-origin: 50% 50%; animation: cLegB90 90s ease-in-out infinite; }
+    .ckid-turn { transform-box: fill-box; transform-origin: 50% 100%; animation: cKidTurn90 90s ease-in-out infinite; }
+    .ckid-head { transform-box: fill-box; transform-origin: 50% 50%; animation: cKidHead90 90s ease-in-out infinite; }
+    .ckid-arm { transform-box: fill-box; transform-origin: 50% 50%; animation: cKidArm90 90s ease-in-out infinite; }
+
+    .cbless-0 { animation: cBlessRay0 90s ease-in-out infinite; }
+    .cbless-1 { animation: cBlessRay1 90s ease-in-out infinite; }
+    .cbless-2 { animation: cBlessRay2 90s ease-in-out infinite; }
+    .cbless-3 { animation: cBlessRay3 90s ease-in-out infinite; }
+    .cbless-4 { animation: cBlessRay4 90s ease-in-out infinite; }
+    .cbless-5 { animation: cBlessRay5 90s ease-in-out infinite; }
+    .cbless-6 { animation: cBlessRay6 90s ease-in-out infinite; }
+    .cbless-7 { animation: cBlessRay7 90s ease-in-out infinite; }
+    .cbless-8 { animation: cBlessRay8 90s ease-in-out infinite; }
+
+    .cack-0 { transform-box: fill-box; transform-origin: center center; animation: cAck0 90s ease-in-out infinite; }
+    .cack-1 { transform-box: fill-box; transform-origin: center center; animation: cAck1 90s ease-in-out infinite; }
+    .cack-2 { transform-box: fill-box; transform-origin: center center; animation: cAck2 90s ease-in-out infinite; }
+    .cack-3 { transform-box: fill-box; transform-origin: center center; animation: cAck3 90s ease-in-out infinite; }
+    .cack-4 { transform-box: fill-box; transform-origin: center center; animation: cAck4 90s ease-in-out infinite; }
+    .cack-5 { transform-box: fill-box; transform-origin: center center; animation: cAck5 90s ease-in-out infinite; }
+    .cack-6 { transform-box: fill-box; transform-origin: center center; animation: cAck6 90s ease-in-out infinite; }
+    .cack-7 { transform-box: fill-box; transform-origin: center center; animation: cAck7 90s ease-in-out infinite; }
+    .cack-8 { transform-box: fill-box; transform-origin: center center; animation: cAck8 90s ease-in-out infinite; }
+
+    @keyframes cKidWalk90 {
+      0%, 10.6% { transform: translate(0px, 0px); }
+      12.8%, 21.8% { transform: translate(35px, 1px); }
+      24.0%, 32.9% { transform: translate(68px, 2px); }
+      35.1%, 44.0% { transform: translate(98px, 3px); }
+      46.2%, 54.6% { transform: translate(125px, 4px); }
+      58.5%, 66.2% { transform: translate(-125px, 4px); }
+      68.4%, 77.3% { transform: translate(-98px, 3px); }
+      79.5%, 88.4% { transform: translate(-68px, 2px); }
+      90.6%, 97.6% { transform: translate(-35px, 1px); }
+      100% { transform: translate(0px, 0px); }
+    }
+    @keyframes cKidBob90 {
+      0%, 10.5%, 13%, 21.7%, 24.2%, 32.8%, 35.3%, 43.9%, 46.4%, 54.5%, 58.7%, 66.1%, 68.6%, 77.2%, 79.7%, 88.3%, 90.8%, 97.5%, 100% { transform: translateY(0px); }
+      11.1%, 12.2%, 22.3%, 23.4%, 33.4%, 34.5%, 44.5%, 45.6%, 55.2%, 56.2%, 57.2%, 58.1%, 66.8%, 67.8%, 77.9%, 78.9%, 89.0%, 90.0%, 98.3%, 99.3% { transform: translateY(-2.8px); }
+    }
+    @keyframes cLegF90 {
+      0%, 10.5%, 12.9%, 21.7%, 24.1%, 32.8%, 35.2%, 43.9%, 46.3%, 54.5%, 58.6%, 66.1%, 68.5%, 77.2%, 79.6%, 88.3%, 90.7%, 97.5%, 100% { transform: rotate(0deg); }
+      11.0%, 22.2%, 33.3%, 44.4%, 55.0%, 56.4%, 57.8%, 66.7%, 77.8%, 88.9%, 98.1% { transform: rotate(19deg); }
+      11.7%, 22.9%, 34.0%, 45.1%, 55.7%, 57.1%, 67.4%, 78.5%, 89.6%, 98.9% { transform: rotate(-18deg); }
+      12.3%, 23.5%, 34.6%, 45.7%, 68.0%, 79.1%, 90.2%, 99.5% { transform: rotate(14deg); }
+    }
+    @keyframes cLegB90 {
+      0%, 10.5%, 12.9%, 21.7%, 24.1%, 32.8%, 35.2%, 43.9%, 46.3%, 54.5%, 58.6%, 66.1%, 68.5%, 77.2%, 79.6%, 88.3%, 90.7%, 97.5%, 100% { transform: rotate(0deg); }
+      11.0%, 22.2%, 33.3%, 44.4%, 55.0%, 56.4%, 57.8%, 66.7%, 77.8%, 88.9%, 98.1% { transform: rotate(-19deg); }
+      11.7%, 22.9%, 34.0%, 45.1%, 55.7%, 57.1%, 67.4%, 78.5%, 89.6%, 98.9% { transform: rotate(18deg); }
+      12.3%, 23.5%, 34.6%, 45.7%, 68.0%, 79.1%, 90.2%, 99.5% { transform: rotate(-14deg); }
+    }
+    @keyframes cKidTurn90 {
+      0%, 54.4% { transform: scaleX(1); }
+      55.0%, 97.6% { transform: scaleX(-1); }
+      98.2%, 100% { transform: scaleX(1); }
+    }
+    @keyframes cKidHead90 {
+      0%, 10.4% { transform: rotate(-22deg); }
+      12.9%, 21.5% { transform: rotate(-18deg); }
+      24.1%, 32.6% { transform: rotate(-10deg); }
+      35.2%, 43.7% { transform: rotate(-2deg); }
+      46.3%, 54.4% { transform: rotate(7deg); }
+      58.6%, 65.9% { transform: rotate(7deg); }
+      68.5%, 77.0% { transform: rotate(-2deg); }
+      79.6%, 88.1% { transform: rotate(-10deg); }
+      90.7%, 97.4% { transform: rotate(-18deg); }
+      100% { transform: rotate(-22deg); }
+    }
+    @keyframes cKidArm90 {
+      0%, 1.5% { transform: rotate(-20deg); }
+      5.5% { transform: rotate(-30deg); }
+      9.8% { transform: rotate(-20deg); }
+      11.5% { transform: rotate(42deg); }
+      13.2% { transform: rotate(-14deg); }
+      17.2% { transform: rotate(-24deg); }
+      21.4% { transform: rotate(-14deg); }
+      22.8% { transform: rotate(42deg); }
+      24.4% { transform: rotate(-4deg); }
+      28.4% { transform: rotate(-14deg); }
+      32.4% { transform: rotate(-4deg); }
+      34.0% { transform: rotate(42deg); }
+      35.6% { transform: rotate(8deg); }
+      39.5% { transform: rotate(-2deg); }
+      43.5% { transform: rotate(8deg); }
+      45.0% { transform: rotate(42deg); }
+      46.6% { transform: rotate(20deg); }
+      50.5% { transform: rotate(10deg); }
+      54.2% { transform: rotate(20deg); }
+      56.5% { transform: rotate(48deg); }
+      59.0% { transform: rotate(20deg); }
+      62.5% { transform: rotate(10deg); }
+      65.8% { transform: rotate(20deg); }
+      67.3% { transform: rotate(42deg); }
+      68.9% { transform: rotate(8deg); }
+      72.8% { transform: rotate(-2deg); }
+      76.8% { transform: rotate(8deg); }
+      78.4% { transform: rotate(42deg); }
+      80.0% { transform: rotate(-4deg); }
+      84.0% { transform: rotate(-14deg); }
+      87.8% { transform: rotate(-4deg); }
+      89.4% { transform: rotate(42deg); }
+      91.0% { transform: rotate(-14deg); }
+      94.5% { transform: rotate(-24deg); }
+      97.4% { transform: rotate(-14deg); }
+      98.8% { transform: rotate(38deg); }
+      100% { transform: rotate(-20deg); }
+    }
+    @keyframes cBlessRay0 { 0%, 10.6%, 99.6%, 100% { opacity: 0; } 1.2%, 9.2% { opacity: 0.95; } }
+    @keyframes cBlessRay1 { 0%, 12.6%, 22.0%, 100% { opacity: 0; } 14.0%, 20.6% { opacity: 0.92; } }
+    @keyframes cBlessRay2 { 0%, 23.8%, 33.1%, 100% { opacity: 0; } 25.2%, 31.6% { opacity: 0.92; } }
+    @keyframes cBlessRay3 { 0%, 34.9%, 44.2%, 100% { opacity: 0; } 36.4%, 42.6% { opacity: 0.92; } }
+    @keyframes cBlessRay4 { 0%, 46.0%, 54.6%, 100% { opacity: 0; } 47.4%, 53.2% { opacity: 0.9; } }
+    @keyframes cBlessRay5 { 0%, 58.3%, 66.3%, 100% { opacity: 0; } 59.8%, 65.0% { opacity: 0.92; } }
+    @keyframes cBlessRay6 { 0%, 68.2%, 77.4%, 100% { opacity: 0; } 69.8%, 76.0% { opacity: 0.92; } }
+    @keyframes cBlessRay7 { 0%, 79.3%, 88.5%, 100% { opacity: 0; } 80.8%, 87.0% { opacity: 0.95; } }
+    @keyframes cBlessRay8 { 0%, 90.4%, 97.6%, 100% { opacity: 0; } 91.8%, 96.4% { opacity: 0.92; } }
+
+    @keyframes cAck0 { 0%, 10.6%, 100% { opacity: 0; transform: scale(0.9); } 1.5%, 9.0% { opacity: 0.95; transform: scale(1.2); } }
+    @keyframes cAck1 { 0%, 12.6%, 22.0%, 100% { opacity: 0; transform: scale(0.9); } 14.0%, 20.6% { opacity: 0.95; transform: scale(1.24); } }
+    @keyframes cAck2 { 0%, 23.8%, 33.1%, 100% { opacity: 0; transform: scale(0.9); } 25.2%, 31.6% { opacity: 0.95; transform: scale(1.22); } }
+    @keyframes cAck3 { 0%, 34.9%, 44.2%, 100% { opacity: 0; transform: scale(0.9); } 36.4%, 42.6% { opacity: 0.95; transform: scale(1.24); } }
+    @keyframes cAck4 { 0%, 46.0%, 54.6%, 100% { opacity: 0; transform: scale(0.9); } 47.4%, 53.2% { opacity: 0.95; transform: scale(1.24); } }
+    @keyframes cAck5 { 0%, 58.3%, 66.3%, 100% { opacity: 0; transform: scale(0.9); } 59.8%, 65.0% { opacity: 0.95; transform: scale(1.24); } }
+    @keyframes cAck6 { 0%, 68.2%, 77.4%, 100% { opacity: 0; transform: scale(0.9); } 69.8%, 76.0% { opacity: 0.95; transform: scale(1.22); } }
+    @keyframes cAck7 { 0%, 79.3%, 88.5%, 100% { opacity: 0; transform: scale(0.9); } 80.8%, 87.0% { opacity: 0.95; transform: scale(1.24); } }
+    @keyframes cAck8 { 0%, 90.4%, 97.6%, 100% { opacity: 0; transform: scale(0.9); } 91.8%, 96.4% { opacity: 0.95; transform: scale(1.24); } }
+
+    @keyframes cBlink {
+      0%, 91%, 100% { transform: scaleY(1); }
+      95% { transform: scaleY(0.1); }
+      98% { transform: scaleY(1); }
+    }
+    @keyframes cPulse {
+      0%, 100% { transform: scale(1); opacity: 0.88; }
+      50% { transform: scale(1.09); opacity: 1; }
+    }
+    @keyframes cSpinCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes cSpinCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes cTail {
+      0%, 100% { transform: rotate(-2deg); opacity: 0.86; }
+      50% { transform: rotate(3deg); opacity: 1; }
+    }
+    @keyframes cTwinkle {
+      0%, 100% { opacity: 0.18; }
+      50% { opacity: 0.88; }
+    }
+    @keyframes cScarf {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(3.8deg); }
+    }
+    @keyframes cRise {
+      0% { transform: translate(0px, 20px); opacity: 0; }
+      25% { opacity: 0.72; }
+      100% { transform: translate(14px, -110px); opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cr-pulse, .cr-rahu-1, .cr-rahu-2, .cr-ketu-tail,
+      .cr-star-1, .cr-star-2, .cr-blink-1, .cr-blink-2,
+      .cr-blink-3, .cr-scarf, .cr-mote, .cr-mote-2,
+      .ckid-walk, .ckid-bob, .cleg-front, .cleg-back,
+      .ckid-turn, .ckid-head, .ckid-arm,
+      .cbless-0, .cbless-1, .cbless-2, .cbless-3, .cbless-4, .cbless-5, .cbless-6, .cbless-7, .cbless-8,
+      .cack-0, .cack-1, .cack-2, .cack-3, .cack-4, .cack-5, .cack-6, .cack-7, .cack-8 {
+        animation: none;
+      }
+    }
+  </style>
+
+  <!-- Deep Calm Midnight Sky -->
+  <rect width="1600" height="900" fill="url(#cSky)"/>
+  <rect width="1600" height="900" fill="url(#cNebula)"/>
+  <circle cx="250" cy="235" r="165" fill="url(#cRahuMist)"/>
+  <circle cx="1350" cy="235" r="175" fill="url(#cKetuMist)"/>
+
+  <!-- Stars -->
+  <g fill="#f2ecff">
+    <circle class="cr-star-1" cx="120" cy="84" r="1.3"/>
+    <circle class="cr-star-2" cx="215" cy="140" r="1.1"/>
+    <circle class="cr-star-1" cx="380" cy="70" r="1.2"/>
+    <circle class="cr-star-2" cx="560" cy="52" r="1.1"/>
+    <circle class="cr-star-1" cx="730" cy="40" r="1.2"/>
+    <circle class="cr-star-2" cx="890" cy="48" r="1.1"/>
+    <circle class="cr-star-1" cx="1060" cy="64" r="1.2"/>
+    <circle class="cr-star-2" cx="1220" cy="78" r="1.1"/>
+    <circle class="cr-star-1" cx="1410" cy="110" r="1.4"/>
+    <circle class="cr-star-2" cx="1495" cy="215" r="1.1"/>
+    <circle class="cr-star-1" cx="95" cy="295" r="1.2"/>
+    <circle class="cr-star-2" cx="280" cy="390" r="1.0"/>
+    <circle class="cr-star-1" cx="1320" cy="380" r="1.1"/>
+    <circle class="cr-star-2" cx="1475" cy="490" r="1.2"/>
+    <circle class="cr-star-1" cx="165" cy="520" r="1.0"/>
+  </g>
+
+  <path d="M250 235 Q800 5 1350 235" fill="none" stroke="#c8b8ff" stroke-width="0.9" stroke-dasharray="3 10" opacity="0.2"/>
+  <!-- Dedicated Colored Blessing Rays Shining Down From the Active Planet -->
+  <g filter="url(#cBlessBlur)">
+    <g class="cbless-0">
+      <polygon points="800,120 738,760 862,760" fill="url(#cBless0)"/>
+      <ellipse cx="800" cy="754" rx="58" ry="10" fill="#ffd97d" opacity="0.3"/>
+    </g>
+    <g class="cbless-1">
+      <polygon points="932,96 782,760 888,760" fill="url(#cBless1)"/>
+      <ellipse cx="835" cy="755" rx="54" ry="10" fill="#5af2b2" opacity="0.28"/>
+    </g>
+    <g class="cbless-2">
+      <polygon points="1066,118 814,760 922,760" fill="url(#cBless2)"/>
+      <ellipse cx="868" cy="756" rx="56" ry="10" fill="#f7c25c" opacity="0.3"/>
+    </g>
+    <g class="cbless-3">
+      <polygon points="1208,162 844,760 952,760" fill="url(#cBless3)"/>
+      <ellipse cx="898" cy="757" rx="54" ry="10" fill="#f2b8f2" opacity="0.3"/>
+    </g>
+    <g class="cbless-4">
+      <polygon points="1350,235 870,762 980,762" fill="url(#cBless4)"/>
+      <ellipse cx="925" cy="758" rx="56" ry="10" fill="#cfc6de" opacity="0.28"/>
+    </g>
+    <g class="cbless-5">
+      <polygon points="250,235 620,762 730,762" fill="url(#cBless5)"/>
+      <ellipse cx="675" cy="758" rx="56" ry="10" fill="#bba0f5" opacity="0.3"/>
+    </g>
+    <g class="cbless-6">
+      <polygon points="392,162 648,760 756,760" fill="url(#cBless6)"/>
+      <ellipse cx="702" cy="757" rx="54" ry="10" fill="#9bb8f5" opacity="0.3"/>
+    </g>
+    <g class="cbless-7">
+      <polygon points="534,118 678,760 786,760" fill="url(#cBless7)"/>
+      <ellipse cx="732" cy="756" rx="56" ry="10" fill="#cfe2ff" opacity="0.32"/>
+    </g>
+    <g class="cbless-8">
+      <polygon points="668,96 710,760 818,760" fill="url(#cBless8)"/>
+      <ellipse cx="765" cy="755" rx="54" ry="10" fill="#ff8f6b" opacity="0.28"/>
+    </g>
+  </g>
+  <polygon points="800,115 620,765 980,765" fill="url(#cHopeBeam)" opacity="0.45"/>
+
+  <!-- 8. Rahu (Realistic Smoke Planet + Cute Glowing Eyes) -->
+  <g transform="translate(250, 235)">
+    <circle class="cack-5" cx="0" cy="0" r="38" fill="none" stroke="#d4c2ff" stroke-width="1.8" filter="url(#cTiny)"/>
+    <g class="cr-rahu-1" filter="url(#cSmoke)">
+      <path d="M-44 -10 C-62 -36 -30 -60 4 -48 C28 -68 58 -36 42 -6 C64 20 34 54 6 44 C-24 62 -58 34 -44 -10 Z" fill="url(#cRahuSmoke)"/>
+    </g>
+    <g class="cr-rahu-2" filter="url(#cSmoke)">
+      <circle cx="16" cy="-22" r="16" fill="#8f80b8" opacity="0.3"/>
+      <circle cx="-18" cy="20" r="17" fill="#5e4e85" opacity="0.3"/>
+    </g>
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#c3b3f0" stroke-width="1.6" opacity="0.52" filter="url(#cTiny)"/>
+    <circle cx="0" cy="0" r="22" fill="url(#cRahuCore)"/>
+    <path d="M12 -18 A22 22 0 0 1 18 12" fill="none" stroke="#e4d6ff" stroke-width="1.7" stroke-linecap="round" opacity="0.76"/>
+    <g class="cr-blink-2">
+      <ellipse cx="-5.5" cy="-1" rx="4.4" ry="5" fill="#2a1f42"/>
+      <ellipse cx="-4.0" cy="0.2" rx="2.9" ry="3.6" fill="#f3edff"/>
+      <circle cx="-3.1" cy="-1.2" r="1.2" fill="#ffffff"/>
+      <ellipse cx="8.0" cy="-1" rx="4.4" ry="5" fill="#2a1f42"/>
+      <ellipse cx="9.5" cy="0.2" rx="2.9" ry="3.6" fill="#f3edff"/>
+      <circle cx="10.4" cy="-1.2" r="1.2" fill="#ffffff"/>
+    </g>
+    <path d="M-0.5 8 Q1.6 10 3.8 8.2" fill="none" stroke="#d9ccff" stroke-width="1.1" stroke-linecap="round" opacity="0.7"/>
+  </g>
+
+  <!-- 7. Shani (Saturn — Cassini Rings + Cute Eyes) -->
+  <g transform="translate(392, 162)">
+    <circle class="cack-6" cx="0" cy="0" r="36" fill="none" stroke="#c8dbff" stroke-width="1.6" filter="url(#cTiny)"/>
+    <g transform="rotate(-17)">
+      <path d="M-40 0 A40 11 0 0 1 40 0" fill="none" stroke="#9eb5eb" stroke-width="5" opacity="0.34"/>
+    </g>
+    <circle cx="0" cy="0" r="20" fill="url(#cSatBody)"/>
+    <g class="cr-blink-1">
+      <ellipse cx="-4.8" cy="-1.2" rx="3.8" ry="4.5" fill="#182038"/>
+      <circle cx="-3.6" cy="-2.6" r="1.4" fill="#ffffff"/>
+      <ellipse cx="7.6" cy="-1.2" rx="3.8" ry="4.5" fill="#182038"/>
+      <circle cx="8.8" cy="-2.6" r="1.4" fill="#ffffff"/>
+    </g>
+    <path d="M0 5.6 Q1.8 7.5 3.6 5.6" fill="none" stroke="#1e2745" stroke-width="1.1" stroke-linecap="round" opacity="0.75"/>
+    <g transform="rotate(-17)">
+      <path d="M-40 0 A40 11 0 0 0 40 0" fill="none" stroke="#d9e6ff" stroke-width="5" opacity="0.65"/>
+      <path d="M-34 0 A34 9.5 0 0 0 34 0" fill="none" stroke="#1e2642" stroke-width="1.2" opacity="0.75"/>
+    </g>
+  </g>
+
+  <!-- 2. Chandra (Moon — Cratered Silver + Cute Dreamy Eyes) -->
+  <g transform="translate(534, 118)">
+    <circle class="cack-7" cx="0" cy="0" r="34" fill="none" stroke="#e6f0ff" stroke-width="1.6" filter="url(#cTiny)"/>
+    <circle cx="0" cy="0" r="40" fill="#b7ccf2" opacity="0.2" filter="url(#cGlow)"/>
+    <circle cx="0" cy="0" r="20" fill="url(#cChandraBody)"/>
+    <g clip-path="url(#cMoonClip)" opacity="0.28">
+      <ellipse cx="-9" cy="-8" rx="5.5" ry="4" fill="#7085ad"/>
+      <circle cx="11" cy="9" r="3.6" fill="#7f95bd"/>
+    </g>
+    <ellipse cx="-9" cy="4.6" rx="3.4" ry="1.8" fill="url(#cBlush)"/>
+    <ellipse cx="11" cy="4.6" rx="3.4" ry="1.8" fill="url(#cBlush)"/>
+    <g class="cr-blink-3">
+      <ellipse cx="-5.5" cy="-1" rx="4" ry="4.6" fill="#232c45"/>
+      <circle cx="-4.8" cy="-2.4" r="1.5" fill="#ffffff"/>
+      <ellipse cx="7.0" cy="-1" rx="4" ry="4.6" fill="#232c45"/>
+      <circle cx="7.7" cy="-2.4" r="1.5" fill="#ffffff"/>
+    </g>
+    <path d="M-1.2 5.8 Q1 8 3.2 5.8" fill="none" stroke="#313d5e" stroke-width="1.15" stroke-linecap="round" opacity="0.78"/>
+  </g>
+
+  <!-- 3. Mangala (Mars) -->
+  <g transform="translate(668, 96)">
+    <circle class="cack-8" cx="0" cy="0" r="28" fill="none" stroke="#ffad8a" stroke-width="1.6" filter="url(#cTiny)"/>
+    <circle cx="0" cy="0" r="32" fill="#ff704d" opacity="0.22" filter="url(#cGlow)"/>
+    <circle cx="0" cy="0" r="17" fill="url(#cMarsBody)"/>
+    <g class="cr-blink-1">
+      <ellipse cx="-4.5" cy="-0.8" rx="3.4" ry="4" fill="#2e1010"/>
+      <circle cx="-4.2" cy="-2.1" r="1.25" fill="#ffffff"/>
+      <ellipse cx="6.2" cy="-0.8" rx="3.4" ry="4" fill="#2e1010"/>
+      <circle cx="6.5" cy="-2.1" r="1.25" fill="#ffffff"/>
+    </g>
+    <path d="M-1 5 Q0.8 6.8 2.6 5" fill="none" stroke="#3d1414" stroke-width="1.05" stroke-linecap="round" opacity="0.8"/>
+  </g>
+
+  <!-- 1. Surya (Sun — Radiant + Smiling Cute Eyes) -->
+  <g transform="translate(800, 120)">
+    <circle class="cack-0" cx="0" cy="0" r="46" fill="none" stroke="#ffe7a3" stroke-width="2" filter="url(#cTiny)"/>
+    <circle class="cr-pulse" cx="0" cy="0" r="68" fill="url(#cSuryaHalo)"/>
+    <circle cx="0" cy="0" r="30" fill="url(#cSuryaDisc)"/>
+    <ellipse cx="-13" cy="6.2" rx="5" ry="2.8" fill="url(#cBlush)"/>
+    <ellipse cx="13" cy="6.2" rx="5" ry="2.8" fill="url(#cBlush)"/>
+    <g class="cr-blink-2">
+      <ellipse cx="-8.2" cy="-0.8" rx="5.2" ry="6" fill="#4a1d06"/>
+      <ellipse cx="-8.2" cy="1" rx="3.1" ry="3.6" fill="#b84a10"/>
+      <circle cx="-9.5" cy="-2.7" r="2.0" fill="#ffffff"/>
+      <ellipse cx="8.2" cy="-0.8" rx="5.2" ry="6" fill="#4a1d06"/>
+      <ellipse cx="8.2" cy="1" rx="3.1" ry="3.6" fill="#b84a10"/>
+      <circle cx="6.9" cy="-2.7" r="2.0" fill="#ffffff"/>
+    </g>
+    <path d="M-4 8.2 Q0 12 4 8.2" fill="none" stroke="#632609" stroke-width="1.5" stroke-linecap="round" opacity="0.85"/>
+  </g>
+
+  <!-- 4. Budha (Mercury) -->
+  <g transform="translate(932, 96)">
+    <circle class="cack-1" cx="0" cy="0" r="27" fill="none" stroke="#85ffc8" stroke-width="1.6" filter="url(#cTiny)"/>
+    <circle cx="0" cy="0" r="30" fill="#4ce6a6" opacity="0.2" filter="url(#cGlow)"/>
+    <circle cx="0" cy="0" r="16" fill="url(#cBudhaBody)"/>
+    <g class="cr-blink-3">
+      <ellipse cx="-6.2" cy="-0.8" rx="3.3" ry="3.9" fill="#0d2b24"/>
+      <circle cx="-6.6" cy="-2.1" r="1.2" fill="#ffffff"/>
+      <ellipse cx="4.5" cy="-0.8" rx="3.3" ry="3.9" fill="#0d2b24"/>
+      <circle cx="4.1" cy="-2.1" r="1.2" fill="#ffffff"/>
+    </g>
+    <path d="M-2.6 5 Q-0.8 6.8 1 5" fill="none" stroke="#0e332a" stroke-width="1.05" stroke-linecap="round" opacity="0.8"/>
+  </g>
+
+  <!-- 5. Brihaspati (Jupiter) -->
+  <g transform="translate(1066, 118)">
+    <circle class="cack-2" cx="0" cy="0" r="38" fill="none" stroke="#ffe399" stroke-width="1.7" filter="url(#cTiny)"/>
+    <circle cx="0" cy="0" r="44" fill="#f5c062" opacity="0.2" filter="url(#cGlow)"/>
+    <circle cx="0" cy="0" r="24" fill="url(#cJupBase)"/>
+    <g clip-path="url(#cJupClip)" opacity="0.38">
+      <path d="M-26 -12 Q0 -8 26 -12" fill="none" stroke="#854b19" stroke-width="4.5"/>
+      <path d="M-26 9 Q0 13 26 9" fill="none" stroke="#fff2c2" stroke-width="3.2"/>
+    </g>
+    <ellipse cx="-11" cy="5.2" rx="3.6" ry="2" fill="url(#cBlush)"/>
+    <ellipse cx="9" cy="5.2" rx="3.6" ry="2" fill="url(#cBlush)"/>
+    <g class="cr-blink-1">
+      <ellipse cx="-7.5" cy="-1.2" rx="4.2" ry="4.9" fill="#3b1d0c"/>
+      <circle cx="-8.3" cy="-2.7" r="1.6" fill="#ffffff"/>
+      <ellipse cx="5.2" cy="-1.2" rx="4.2" ry="4.9" fill="#3b1d0c"/>
+      <circle cx="4.4" cy="-2.7" r="1.6" fill="#ffffff"/>
+    </g>
+    <path d="M-3.5 6.4 Q-1.2 9 1.2 6.4" fill="none" stroke="#4f260e" stroke-width="1.25" stroke-linecap="round" opacity="0.82"/>
+  </g>
+
+  <!-- 6. Shukra (Venus) -->
+  <g transform="translate(1208, 162)">
+    <circle class="cack-3" cx="0" cy="0" r="31" fill="none" stroke="#ffd9f5" stroke-width="1.6" filter="url(#cTiny)"/>
+    <circle cx="0" cy="0" r="34" fill="#f5d0f2" opacity="0.24" filter="url(#cGlow)"/>
+    <path d="M0 -28 L2.6 -2.6 L28 0 L2.6 2.6 L0 28 L-2.6 2.6 L-28 0 L-2.6 -2.6 Z" fill="#fff7fd" opacity="0.48"/>
+    <circle cx="0" cy="0" r="18" fill="url(#cVenusBody)"/>
+    <g class="cr-blink-2">
+      <ellipse cx="-6.5" cy="-0.8" rx="3.6" ry="4.2" fill="#38183b"/>
+      <circle cx="-7.2" cy="-2.2" r="1.35" fill="#ffffff"/>
+      <ellipse cx="4.8" cy="-0.8" rx="3.6" ry="4.2" fill="#38183b"/>
+      <circle cx="4.1" cy="-2.2" r="1.35" fill="#ffffff"/>
+    </g>
+    <path d="M-2.8 5.4 Q-0.8 7.2 1.2 5.4" fill="none" stroke="#4a214f" stroke-width="1.1" stroke-linecap="round" opacity="0.8"/>
+  </g>
+
+  <!-- 9. Ketu (Realistic Smoke Comet Planet + Cute Glowing Eyes) -->
+  <g transform="translate(1350, 235)">
+    <circle class="cack-4" cx="0" cy="0" r="36" fill="none" stroke="#e4dcf5" stroke-width="1.8" filter="url(#cTiny)"/>
+    <g class="cr-ketu-tail" filter="url(#cSmoke)">
+      <path d="M-10 -20 C34 -26 78 -6 122 18 C148 32 168 38 190 46 C144 50 96 42 54 30 C20 22 -6 16 -12 14 Z" fill="url(#cKetuTail)"/>
+      <circle cx="56" cy="10" r="16" fill="#7c7394" opacity="0.3"/>
+    </g>
+    <circle cx="0" cy="0" r="22" fill="none" stroke="#d4cce6" stroke-width="1.5" opacity="0.48" filter="url(#cTiny)"/>
+    <circle cx="0" cy="0" r="20" fill="url(#cKetuCore)"/>
+    <path d="M-13 14 A20 20 0 0 1 -11 -16" fill="none" stroke="#ede6fa" stroke-width="1.6" stroke-linecap="round" opacity="0.72"/>
+    <g class="cr-blink-3">
+      <ellipse cx="-8.0" cy="-1" rx="4.2" ry="4.8" fill="#2c243b"/>
+      <ellipse cx="-9.5" cy="0.2" rx="2.7" ry="3.4" fill="#f7f4ff"/>
+      <circle cx="-10.3" cy="-1.2" r="1.15" fill="#ffffff"/>
+      <ellipse cx="5.2" cy="-1" rx="4.2" ry="4.8" fill="#2c243b"/>
+      <ellipse cx="3.7" cy="0.2" rx="2.7" ry="3.4" fill="#f7f4ff"/>
+      <circle cx="2.9" cy="-1.2" r="1.15" fill="#ffffff"/>
+    </g>
+    <path d="M-3.8 7.6 Q-1.6 9.5 0.6 7.8" fill="none" stroke="#ded6ed" stroke-width="1.05" stroke-linecap="round" opacity="0.7"/>
+  </g>
+
+  <!-- Lower Hill & Kid Looking Up With Hope -->
+  <path d="M-20 818 C240 778 520 754 800 748 C1080 754 1360 778 1620 818 L1620 900 L-20 900 Z" fill="url(#cHill)"/>
+  <path d="M220 784 C430 760 620 750 800 748 C980 750 1170 760 1380 784" fill="none" stroke="url(#cHillRim)" stroke-width="2" stroke-linecap="round"/>
+
+  <g transform="translate(800, 754)">
+    <g class="ckid-walk">
+      <g class="ckid-bob">
+        <g transform="scale(1.06)">
+          <g class="ckid-turn">
+            <rect x="-90" y="-125" width="180" height="130" fill="#000000" fill-opacity="0"/>
+            <path class="cr-scarf" d="M-12 -78 C-28 -79 -46 -71 -64 -74 C-74 -75 -80 -71 -84 -68 C-76 -64 -70 -61 -80 -56 C-64 -59 -46 -63 -28 -68 C-20 -70 -14 -70 -8 -70 Z" fill="#181226"/>
+            <g class="cleg-back">
+              <circle cx="-6" cy="-38" r="42" fill="#000000" fill-opacity="0"/>
+              <g fill="#0c0a14">
+                <path d="M-11 -40 L-13 -4 L-6 -4 L-2 -40 Z"/>
+                <path d="M-14 -5 C-14 -8 -7 -8 -4 -5 L1 -3 C3 -2 2 1 -1 1 L-14 1 Z"/>
+              </g>
+            </g>
+            <g class="cleg-front">
+              <circle cx="7" cy="-38" r="42" fill="#000000" fill-opacity="0"/>
+              <g fill="#0c0a14">
+                <path d="M2 -40 L8 -3 L16 -3 L12 -40 Z"/>
+                <path d="M7 -5 C8 -8 14 -8 18 -5 L24 -2 C26 -1 25 2 22 2 L7 2 Z"/>
+              </g>
+            </g>
+            <g fill="#0c0a14">
+              <path d="M-14 -38 C-17 -48 -17 -62 -15 -72 C-14 -76 -11 -79 -6 -79 L9 -78 C14 -77 17 -73 16 -67 C15 -56 14 -45 14 -37 C6 -34 -6 -34 -14 -38 Z"/>
+              <path d="M-14 -73 C-21 -74 -23 -82 -16 -85 C-12 -87 -8 -84 -7 -78 Z"/>
+              <path d="M-12 -72 C-18 -62 -19 -51 -16 -42 C-14 -38 -9 -40 -10 -44 C-12 -52 -11 -60 -7 -68 Z"/>
+              <path d="M-8 -76 L6 -77 L7 -86 L-6 -85 Z"/>
+              <path d="M-13 -77 C-4 -81 7 -80 13 -76 C14 -73 12 -70 7 -69 C-2 -68 -10 -70 -14 -73 Z"/>
+            </g>
+            <g class="ckid-arm">
+              <circle cx="11" cy="-69" r="34" fill="#000000" fill-opacity="0"/>
+              <g fill="#0c0a14">
+                <path d="M10 -72 C19 -76 26 -84 32 -95 C34 -99 38 -97 36 -92 C29 -80 21 -70 11 -64 Z"/>
+                <path d="M32 -94 C34 -99 36 -103 39 -102 C41 -101 39 -96 38 -94 C41 -97 43 -97 43 -94 C43 -92 39 -90 37 -90 C39 -89 41 -87 40 -86 C38 -85 34 -88 32 -92 Z"/>
+              </g>
+              <path d="M12 -72 C20 -77 27 -85 33 -96 C36 -100 38 -102 39 -101" fill="none" stroke="#ffe9b3" stroke-width="1.2" stroke-linecap="round" opacity="0.85"/>
+            </g>
+            <g class="ckid-head">
+              <circle cx="0" cy="-83" r="34" fill="#000000" fill-opacity="0"/>
+              <g transform="translate(0, -83) rotate(-20)" fill="#0c0a14">
+                <path d="M-6 2 C-12 0 -16 -5 -16 -12 C-16 -20 -10 -27 0 -27 C8 -27 13 -22 14 -16 L15 -12 L18 -9 C19 -8 18 -6 15 -6 L14 -4 C14 -1 12 0 10 0 C8 1 4 2 -6 2 Z"/>
+                <path d="M-16 -10 C-19 -14 -18 -20 -14 -24 C-16 -26 -14 -30 -9 -28 C-9 -33 -4 -34 1 -30 C5 -34 11 -31 12 -25 C15 -26 17 -22 14 -19 C11 -22 6 -23 1 -22 C-5 -21 -11 -16 -13 -9 Z"/>
+                <path d="M-2 -31 C4 -33 10 -30 12 -25 C14 -24 15 -22 13 -20 C14 -18 14 -15 15 -12 L18 -9 C18 -8 17 -6 15 -6 L14 -3 C13 -1 11 0 9 0" fill="none" stroke="#ffe7aa" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <g filter="url(#cTiny)">
+    <circle class="cr-mote" cx="760" cy="700" r="2" fill="#ffe7a3"/>
+    <circle class="cr-mote-2" cx="840" cy="680" r="1.8" fill="#d9ccff"/>
+    <circle class="cr-mote" cx="795" cy="560" r="1.6" fill="#fff2cc"/>
+  </g>
+</svg>
