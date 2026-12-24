@@ -27,12 +27,12 @@ A warm midnight dark UI theme plugin for **Google Antigravity**, featuring anima
 
    **Windows (PowerShell):**
    ```powershell
-   git clone https://github.com/happy000007/planets-theme.git "$env:USERPROFILE\.gemini\config\plugins\golden-horizon"
+   git clone https://github.com/happy000007/Planet-Theme.git "$env:USERPROFILE\.gemini\config\plugins\golden-horizon"
    ```
 
    **macOS / Linux:**
    ```bash
-   git clone https://github.com/happy000007/planets-theme.git ~/.gemini/config/plugins/golden-horizon
+   git clone https://github.com/happy000007/Planet-Theme.git ~/.gemini/config/plugins/golden-horizon
    ```
 
 2. Open **Customizations / Plugins** in Antigravity, find **Golden Horizon — Planets Theme**, and click **Apply** under **Themes**.
@@ -41,7 +41,7 @@ A warm midnight dark UI theme plugin for **Google Antigravity**, featuring anima
 ## Structure
 
 ```text
-planets-theme/
+Planet-Theme/
 ├── plugin.json
 ├── themes/
 │   └── golden-horizon.json
